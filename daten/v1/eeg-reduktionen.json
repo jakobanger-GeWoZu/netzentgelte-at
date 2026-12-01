@@ -1,5 +1,99 @@
 {
   "schema": "netzentgelte-at/eeg-reduktionen/v1",
   "beschreibung": "Abschläge auf das Netznutzungsentgelt für Energiegemeinschaften (Anteil der aus der Gemeinschaft bezogenen Energie).",
-  "eintraege": []
+  "eintraege": [
+    {
+      "id": "lokal-ne67-2027e",
+      "gemeinschaft": "lokal",
+      "netzebenen": [
+        6,
+        7
+      ],
+      "reduktion_pct": 49,
+      "gilt_fuer": [
+        "netznutzung_arbeitspreis"
+      ],
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 (SNE-T-V 2027), Begutachtungsentwurf",
+        "bgbl": null,
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "fundstelle": "§ 9"
+      },
+      "anmerkung": "Gilt nur für den Arbeitspreis nach § 5, nicht für Leistungspreis und Netzverlust. Ermäßigter Arbeitspreis kaufmännisch auf zwei Nachkommastellen (Cent/kWh) gerundet."
+    },
+    {
+      "id": "regional-ne67-2027e",
+      "gemeinschaft": "regional",
+      "netzebenen": [
+        6,
+        7
+      ],
+      "reduktion_pct": 22,
+      "gilt_fuer": [
+        "netznutzung_arbeitspreis"
+      ],
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 (SNE-T-V 2027), Begutachtungsentwurf",
+        "bgbl": null,
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "fundstelle": "§ 9"
+      },
+      "anmerkung": "Gilt nur für den Arbeitspreis nach § 5, nicht für Leistungspreis und Netzverlust. Ermäßigter Arbeitspreis kaufmännisch auf zwei Nachkommastellen (Cent/kWh) gerundet."
+    },
+    {
+      "id": "regional-ne45-2027e",
+      "gemeinschaft": "regional",
+      "netzebenen": [
+        4,
+        5
+      ],
+      "reduktion_pct": 58,
+      "gilt_fuer": [
+        "netznutzung_arbeitspreis"
+      ],
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 (SNE-T-V 2027), Begutachtungsentwurf",
+        "bgbl": null,
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "fundstelle": "§ 9"
+      },
+      "anmerkung": "Gilt nur für den Arbeitspreis nach § 5, nicht für Leistungspreis und Netzverlust. Ermäßigter Arbeitspreis kaufmännisch auf zwei Nachkommastellen (Cent/kWh) gerundet."
+    },
+    {
+      "id": "standort-2027e",
+      "gemeinschaft": "standort",
+      "netzebenen": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "reduktion_pct": 100,
+      "gilt_fuer": [
+        "netznutzung_arbeitspreis"
+      ],
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 (SNE-T-V 2027), Begutachtungsentwurf",
+        "bgbl": null,
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "fundstelle": "§ 9"
+      },
+      "anmerkung": "Standortbereich: 100 %. Netzebenen im Entwurf nicht eingeschränkt; am PDF prüfen. Gilt nur für den Arbeitspreis nach § 5, nicht für Leistungspreis und Netzverlust. Ermäßigter Arbeitspreis kaufmännisch auf zwei Nachkommastellen (Cent/kWh) gerundet."
+    }
+  ]
 }
