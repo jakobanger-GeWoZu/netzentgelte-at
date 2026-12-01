@@ -1,0 +1,57 @@
+name: Wächter (neue Verordnungen im RIS)
+
+on:
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  pruefen:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: RIS abfragen
+        run: python3 waechter/ris.py > treffer.json && cat treffer.json
+      - name: Neue Treffer melden
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PRUEFER_EMAIL: ${{ vars.PRUEFER_EMAIL }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          SMTP_FROM: ${{ secrets.SMTP_FROM }}
+        run: |
+          gh label create ris --color 1d76db --description "Neue Fassung im RIS gefunden" 2>/dev/null || true
+          erstlauf=false
+          if [ "$(gh issue list --label ris --state all --limit 1 --json number --jq length)" = "0" ]; then erstlauf=true; fi
+          python3 - "$erstlauf" <<'PY'
+          import json, subprocess, sys
+          erstlauf = sys.argv[1] == "true"
+          for t in json.load(open("treffer.json")):
+              vorhanden = subprocess.run(["gh", "issue", "list", "--label", "ris", "--state", "all", "--search", f"{t['id']} in:title",
+                                          "--json", "number", "--jq", "length"], capture_output=True, text=True).stdout.strip()
+              if vorhanden not in ("", "0"):
+                  continue
+              titel = f"{t['bgbl'] or t['id']}: {t['titel']} ({t['id']})"
+              body = (f"Im RIS ist eine Fassung erschienen, die die Daten betreffen kann.\n\n"
+                      f"- Titel: {t['titel']}\n- Fundstelle: {t['bgbl']}\n- Ausgegeben: {t['datum']}\n- Dokument: {t['url']}\n"
+                      f"- Suchbegriff: {t['suchbegriff']}\n\n"
+                      "Zu tun: Werte mit dem Dokument vergleichen. Haben sich Werte geändert, neue Einträge mit neuem "
+                      "`gueltig_ab` per Pull Request einreichen (alte Einträge bekommen `gueltig_bis`). "
+                      "Sonst dieses Issue mit einem kurzen Vermerk schließen.")
+              if erstlauf:
+                  body = "Ausgangsstand beim ersten Lauf des Wächters, nur zur Dokumentation.\n\n" + body
+              url = subprocess.run(["gh", "issue", "create", "--label", "ris", "--title", titel, "--body", body],
+                                   capture_output=True, text=True, check=True).stdout.strip()
+              print("Issue:", url)
+              if erstlauf:
+                  subprocess.run(["gh", "issue", "close", url, "--comment", "Ausgangsstand, keine Aktion nötig."], check=True)
+                  continue
+              open("mail.md", "w").write(body + f"\n\nIssue: {url}\n")
+              subprocess.run(["python3", "werkzeuge/mail.py", f"Neue Verordnung im RIS: {t['titel']}", "mail.md"], check=True)
+          PY

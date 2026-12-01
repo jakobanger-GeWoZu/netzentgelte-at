@@ -1,0 +1,11 @@
+{
+  "beschreibung": "Titel, nach denen der Wächter im RIS (Bundesgesetzblatt authentisch, Teil II und I) sucht. Jeder Treffer, für den es noch kein Issue gibt, löst ein Issue und eine Mail aus.",
+  "titel": [
+    "Systemnutzungsentgelte",
+    "Systemnutzungstarife",
+    "Erneuerbaren-Förderbeitrag",
+    "Erneuerbaren-Förderpauschale",
+    "Elektrizitätsabgabe"
+  ],
+  "ab_datum": "2025-01-01"
+}

@@ -1,0 +1,5 @@
+{
+  "schema": "netzentgelte-at/netzentgelte/v1",
+  "beschreibung": "Netznutzungs-, Netzverlust- und Leistungsentgelte je Netzbereich und Netzebene, netto ohne USt.",
+  "eintraege": []
+}

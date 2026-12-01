@@ -1,0 +1,5 @@
+{
+  "schema": "netzentgelte-at/eeg-reduktionen/v1",
+  "beschreibung": "Abschläge auf das Netznutzungsentgelt für Energiegemeinschaften (Anteil der aus der Gemeinschaft bezogenen Energie).",
+  "eintraege": []
+}
