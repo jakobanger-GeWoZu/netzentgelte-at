@@ -5,9 +5,12 @@ on:
     branches: [main]
     paths: ["daten/**", "werkzeuge/**", ".github/workflows/veroeffentlichen.yml"]
   workflow_dispatch:
+  issues:
+    types: [closed, reopened]
 
 permissions:
   contents: read
+  issues: read
   pages: write
   id-token: write
 
@@ -24,6 +27,8 @@ jobs:
           fetch-depth: 0
       - run: python3 werkzeuge/pruefen.py
       - run: python3 werkzeuge/seite_bauen.py
+        env:
+          GH_TOKEN: ${{ github.token }}
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

@@ -8,6 +8,7 @@ on:
 permissions:
   contents: read
   issues: write
+  actions: write
 
 jobs:
   pruefen:
@@ -19,12 +20,6 @@ jobs:
       - name: Neue Treffer melden
         env:
           GH_TOKEN: ${{ github.token }}
-          PRUEFER_EMAIL: ${{ vars.PRUEFER_EMAIL }}
-          SMTP_HOST: ${{ secrets.SMTP_HOST }}
-          SMTP_PORT: ${{ secrets.SMTP_PORT }}
-          SMTP_USER: ${{ secrets.SMTP_USER }}
-          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
-          SMTP_FROM: ${{ secrets.SMTP_FROM }}
         run: |
           gh label create ris --color 1d76db --description "Neue Fassung im RIS gefunden" 2>/dev/null || true
           erstlauf=false
@@ -43,7 +38,9 @@ jobs:
                       f"- Suchbegriff: {t['suchbegriff']}\n\n"
                       "Zu tun: Werte mit dem Dokument vergleichen. Haben sich Werte geändert, neue Einträge mit neuem "
                       "`gueltig_ab` per Pull Request einreichen (alte Einträge bekommen `gueltig_bis`). "
-                      "Sonst dieses Issue mit einem kurzen Vermerk schließen.")
+                      "Sonst dieses Issue mit einem kurzen Vermerk schließen. Solange es offen ist, meldet die "
+                      "veröffentlichte index.json die Verordnung unter `offene_verordnungen`; die Programme zeigen dann "
+                      "„Neue Verordnung erschienen, Werte noch nicht eingetragen“.")
               if erstlauf:
                   body = "Ausgangsstand beim ersten Lauf des Wächters, nur zur Dokumentation.\n\n" + body
               url = subprocess.run(["gh", "issue", "create", "--label", "ris", "--title", titel, "--body", body],
@@ -52,6 +49,7 @@ jobs:
               if erstlauf:
                   subprocess.run(["gh", "issue", "close", url, "--comment", "Ausgangsstand, keine Aktion nötig."], check=True)
                   continue
-              open("mail.md", "w").write(body + f"\n\nIssue: {url}\n")
-              subprocess.run(["python3", "werkzeuge/mail.py", f"Neue Verordnung im RIS: {t['titel']}", "mail.md"], check=True)
+              open("neu", "a").write(url + "\n")
           PY
+          # Neue offene Verordnungen sofort in index.json (Issues des Workflows lösen selbst nichts aus).
+          if [ -s neu ]; then gh workflow run veroeffentlichen.yml; fi
