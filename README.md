@@ -29,11 +29,11 @@ Empfehlung für Programme: einmal täglich `index.json` holen, bei neuer `versio
 
 ## Wie neue Werte hineinkommen
 
-1. Ein **Wächter** (GitHub Actions, täglich) fragt das [RIS](https://ris.bka.gv.at/UI/Ogd.aspx) nach neuen Fassungen der Verordnungen. Gibt es eine, entsteht ein Issue und eine **Mail an die prüfende Person**.
-2. Die Werte werden aus dem amtlichen PDF übertragen und als **Pull Request** eingereicht. `werkzeuge/pruefen.py` prüft Format, Einheiten, Lücken und Überschneidungen.
-3. Die prüfende Person bekommt eine **Mail mit allen geänderten Werten** und den Links zur Quelle, vergleicht sie mit der Verordnung und übernimmt den Pull Request (Merge). Erst dann wird veröffentlicht.
+1. Ein **Wächter** (GitHub Actions, täglich) fragt das [RIS](https://ris.bka.gv.at/UI/Ogd.aspx) nach neuen Fassungen der Verordnungen. Gibt es eine, entsteht ein Issue (Label `ris`). Solange es offen ist, steht die Verordnung in `index.json` unter `offene_verordnungen`, damit Programme „Neue Verordnung erschienen, Werte noch nicht eingetragen“ anzeigen können.
+2. Die Werte werden aus dem amtlichen PDF übertragen und als **Pull Request** eingereicht. `werkzeuge/pruefen.py` prüft Format, Einheiten, Lücken und Überschneidungen und schreibt die geänderten Werte als Kommentar in den Pull Request.
+3. Nach dem Merge wird veröffentlicht. **Übernommen wird nirgends automatisch:** Die Programme melden neue Werte, und jede Energiegemeinschaft prüft und übernimmt sie selbst (in eegabrechnung unter Einstellungen › Kostenvergleich mit „Übernehmen“, „Eigene Werte eintragen“ oder „Später“).
 
-Die Mailadresse der prüfenden Person steht in der Repository-Variable `PRUEFER_EMAIL` und kann jederzeit geändert werden (Settings › Secrets and variables › Actions › Variables). Versand über die Secrets `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASSWORD`, `SMTP_FROM`. Ohne diese Angaben gibt es nur das Issue (GitHub schickt dazu ohnehin eine Benachrichtigung).
+Eine Mail-Prüfung gibt es nicht. Wer bei neuen Verordnungen benachrichtigt werden will, beobachtet das Repository („Watch“ › Custom › Issues).
 
 ## Lizenz
 

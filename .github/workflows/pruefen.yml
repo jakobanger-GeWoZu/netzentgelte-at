@@ -30,7 +30,7 @@ jobs:
           {
             echo "Neue oder geänderte Werte im Pull Request #$PR_NR: $PR_TITEL"
             echo
-            echo "Bitte jeden Wert mit der Quelle vergleichen. Wenn alles stimmt: Pull Request übernehmen (Merge) – erst dann wird veröffentlicht."
+            echo "Bitte jeden Wert mit der Quelle vergleichen. Nach dem Merge wird veröffentlicht; jede EEG sieht die neuen Werte dann im Tool und entscheidet selbst, ob sie sie übernimmt."
             echo "$PR_URL"
             echo
             python3 werkzeuge/pruefen.py --diff "origin/$BASIS"
@@ -42,15 +42,3 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh pr comment ${{ github.event.pull_request.number }} --body-file aenderungen.md --edit-last || gh pr comment ${{ github.event.pull_request.number }} --body-file aenderungen.md
-
-      - name: Mail an die prüfende Person
-        if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && (github.event.action == 'opened' || github.event.action == 'reopened' || github.event.action == 'synchronize')
-        env:
-          PRUEFER_EMAIL: ${{ vars.PRUEFER_EMAIL }}
-          SMTP_HOST: ${{ secrets.SMTP_HOST }}
-          SMTP_PORT: ${{ secrets.SMTP_PORT }}
-          SMTP_USER: ${{ secrets.SMTP_USER }}
-          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
-          SMTP_FROM: ${{ secrets.SMTP_FROM }}
-        run: |
-          python3 werkzeuge/mail.py "Netzentgelte prüfen: #${{ github.event.pull_request.number }}" aenderungen.md

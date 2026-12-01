@@ -3,6 +3,7 @@
 import datetime as dt
 import hashlib
 import json
+import re
 import shutil
 import subprocess
 from pathlib import Path
@@ -14,6 +15,21 @@ DATEIEN = ["netzentgelte.json", "eeg-reduktionen.json", "abgaben.json"]
 
 def git(*a):
     return subprocess.run(["git", *a], cwd=WURZEL, capture_output=True, text=True).stdout.strip()
+
+
+def offene_verordnungen():
+    """Offene Wächter-Issues (Label ris): Verordnung erschienen, Werte noch nicht eingetragen."""
+    try:
+        roh = subprocess.run(["gh", "issue", "list", "--label", "ris", "--state", "open", "--limit", "50",
+                              "--json", "title,body,url"], cwd=WURZEL, capture_output=True, text=True, check=True).stdout
+    except Exception:  # noqa: BLE001 – ohne gh (lokal) einfach leer
+        return []
+    out = []
+    for i in json.loads(roh or "[]"):
+        felder = dict(re.findall(r"^- (Titel|Fundstelle|Ausgegeben|Dokument): (.*)$", i.get("body", ""), re.M))
+        out.append({"bgbl": felder.get("Fundstelle", ""), "titel": felder.get("Titel", i["title"]),
+                    "datum": felder.get("Ausgegeben", ""), "url": felder.get("Dokument") or i["url"], "issue": i["url"]})
+    return sorted(out, key=lambda v: v["datum"])
 
 
 def main():
@@ -39,7 +55,8 @@ def main():
         "commit": git("rev-parse", "--short", "HEAD"),
         "dateien": {n.removesuffix(".json"): f"v1/{n}" for n in DATEIEN},
         "quellen": sorted(quellen.values(), key=lambda q: q["url"] or ""),
-        "hinweis": "Keine Gewähr; maßgeblich ist die kundgemachte Verordnung. status=entwurf nur zur Vorschau.",
+        "offene_verordnungen": offene_verordnungen(),
+        "hinweis": "Keine Gewähr; maßgeblich ist die kundgemachte Verordnung. Entwürfe nur zur Vorschau. Jede EEG prüft und übernimmt die Werte selbst.",
         "lizenz": "CC BY 4.0, Werte aus amtlichen Verordnungen",
     }
     (ZIEL / "v1" / "index.json").write_text(json.dumps(index, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
