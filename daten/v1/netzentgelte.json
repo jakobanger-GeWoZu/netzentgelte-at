@@ -13,7 +13,7 @@
       "status": "entwurf",
       "arbeitspreis_ct_kwh": 0.67,
       "leistungspreis_ct_kw": 356,
-      "leistungspreis_zeitraum": "unklar",
+      "leistungspreis_zeitraum": "monat",
       "netzverlust_ct_kwh": 0.082,
       "quelle": {
         "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 (SNE-T-V 2027), Begutachtungsentwurf",
@@ -21,7 +21,7 @@
         "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
         "fundstelle": "§ 5 Abs. 1 Z 2 lit. c; Netzverlust § 11 lit. b"
       },
-      "anmerkung": "Leistungspreis in Cent/kW wie in der Verordnung; Bezugszeitraum (je Monat oder Jahr) laut Entwurf noch zu prüfen."
+      "anmerkung": "Leistungspreis in Cent je kW und Monat (Begriffsbestimmung § 2 Abs. 1 Z 4 des Entwurfs; 2026 nach SNE-V 2018 noch je Jahr)."
     },
     {
       "id": "noe-ne4-2027e",
@@ -34,7 +34,7 @@
       "status": "entwurf",
       "arbeitspreis_ct_kwh": 0.91,
       "leistungspreis_ct_kw": 419,
-      "leistungspreis_zeitraum": "unklar",
+      "leistungspreis_zeitraum": "monat",
       "netzverlust_ct_kwh": 0.096,
       "quelle": {
         "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 (SNE-T-V 2027), Begutachtungsentwurf",
@@ -42,7 +42,7 @@
         "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
         "fundstelle": "§ 5 Abs. 1 Z 3 lit. d; Netzverlust § 11 lit. b"
       },
-      "anmerkung": "Leistungspreis in Cent/kW wie in der Verordnung; Bezugszeitraum (je Monat oder Jahr) laut Entwurf noch zu prüfen."
+      "anmerkung": "Leistungspreis in Cent je kW und Monat (Begriffsbestimmung § 2 Abs. 1 Z 4 des Entwurfs; 2026 nach SNE-V 2018 noch je Jahr)."
     },
     {
       "id": "noe-ne5-2027e",
@@ -55,7 +55,7 @@
       "status": "entwurf",
       "arbeitspreis_ct_kwh": 1.35,
       "leistungspreis_ct_kw": 544,
-      "leistungspreis_zeitraum": "unklar",
+      "leistungspreis_zeitraum": "monat",
       "netzverlust_ct_kwh": 0.148,
       "quelle": {
         "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 (SNE-T-V 2027), Begutachtungsentwurf",
@@ -63,7 +63,7 @@
         "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
         "fundstelle": "§ 5 Abs. 1 Z 4 lit. d; Netzverlust § 11 lit. b"
       },
-      "anmerkung": "Leistungspreis in Cent/kW wie in der Verordnung; Bezugszeitraum (je Monat oder Jahr) laut Entwurf noch zu prüfen."
+      "anmerkung": "Leistungspreis in Cent je kW und Monat (Begriffsbestimmung § 2 Abs. 1 Z 4 des Entwurfs; 2026 nach SNE-V 2018 noch je Jahr)."
     },
     {
       "id": "noe-ne5-unterbr-2027e",
@@ -95,7 +95,7 @@
       "status": "entwurf",
       "arbeitspreis_ct_kwh": 2.2,
       "leistungspreis_ct_kw": 532,
-      "leistungspreis_zeitraum": "unklar",
+      "leistungspreis_zeitraum": "monat",
       "netzverlust_ct_kwh": 0.227,
       "quelle": {
         "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 (SNE-T-V 2027), Begutachtungsentwurf",
@@ -103,7 +103,7 @@
         "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
         "fundstelle": "§ 5 Abs. 1 Z 5 lit. d; Netzverlust § 11 lit. b"
       },
-      "anmerkung": "Leistungspreis in Cent/kW wie in der Verordnung; Bezugszeitraum (je Monat oder Jahr) laut Entwurf noch zu prüfen."
+      "anmerkung": "Leistungspreis in Cent je kW und Monat (Begriffsbestimmung § 2 Abs. 1 Z 4 des Entwurfs; 2026 nach SNE-V 2018 noch je Jahr)."
     },
     {
       "id": "noe-ne6-unterbr-2027e",
@@ -136,7 +136,7 @@
       "arbeitspreis_ct_kwh": 6.11,
       "arbeitspreis_snap_winap_ct_kwh": 4.89,
       "leistungspreis_ct_kw": 261,
-      "leistungspreis_zeitraum": "unklar",
+      "leistungspreis_zeitraum": "monat",
       "netzverlust_ct_kwh": 0.265,
       "quelle": {
         "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 (SNE-T-V 2027), Begutachtungsentwurf",
@@ -144,7 +144,7 @@
         "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
         "fundstelle": "§ 5 Abs. 1 Z 6 lit. d; Netzverlust § 11 lit. b"
       },
-      "anmerkung": "Leistungspreis in Cent/kW wie in der Verordnung; Bezugszeitraum (je Monat oder Jahr) laut Entwurf noch zu prüfen."
+      "anmerkung": "Leistungspreis in Cent je kW und Monat (Begriffsbestimmung § 2 Abs. 1 Z 4 des Entwurfs; 2026 nach SNE-V 2018 noch je Jahr)."
     },
     {
       "id": "noe-ne7-ueber10-2027e",
@@ -158,7 +158,7 @@
       "arbeitspreis_ct_kwh": 6.11,
       "arbeitspreis_snap_winap_ct_kwh": 4.89,
       "leistungspreis_ct_kw": 392,
-      "leistungspreis_zeitraum": "unklar",
+      "leistungspreis_zeitraum": "monat",
       "netzverlust_ct_kwh": 0.265,
       "quelle": {
         "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 (SNE-T-V 2027), Begutachtungsentwurf",
@@ -166,7 +166,7 @@
         "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
         "fundstelle": "§ 5 Abs. 1 Z 6 lit. d; Netzverlust § 11 lit. b"
       },
-      "anmerkung": "Leistungspreis in Cent/kW wie in der Verordnung; Bezugszeitraum (je Monat oder Jahr) laut Entwurf noch zu prüfen."
+      "anmerkung": "Leistungspreis in Cent je kW und Monat (Begriffsbestimmung § 2 Abs. 1 Z 4 des Entwurfs; 2026 nach SNE-V 2018 noch je Jahr)."
     },
     {
       "id": "noe-ne7-unterbr-2027e",
@@ -200,7 +200,7 @@
       "arbeitspreis_ct_kwh": 5.99,
       "arbeitspreis_snap_winap_ct_kwh": 4.79,
       "leistungspreis_ct_kw": 420,
-      "leistungspreis_zeitraum": "unklar",
+      "leistungspreis_zeitraum": "monat",
       "netzverlust_ct_kwh": 0.265,
       "quelle": {
         "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 (SNE-T-V 2027), Begutachtungsentwurf",
@@ -208,7 +208,7 @@
         "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
         "fundstelle": "§ 5 Abs. 2; Netzverlust § 11 lit. b"
       },
-      "anmerkung": "Übergangswerte nach § 5 Abs. 2, gelten bis zu einem im Entwurf noch offenen Zeitpunkt („XXX“). Leistungspreis in Cent/kW wie in der Verordnung; Bezugszeitraum (je Monat oder Jahr) laut Entwurf noch zu prüfen."
+      "anmerkung": "Übergangswerte nach § 5 Abs. 2, gelten bis zu einem im Entwurf noch offenen Zeitpunkt („XXX“). Leistungspreis in Cent je kW und Monat (Begriffsbestimmung § 2 Abs. 1 Z 4 des Entwurfs; 2026 nach SNE-V 2018 noch je Jahr)."
     },
     {
       "id": "noe-ne7-nichtgem-uebergang-2027e",
