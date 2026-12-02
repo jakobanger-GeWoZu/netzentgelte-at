@@ -10,7 +10,7 @@ from pathlib import Path
 
 WURZEL = Path(__file__).resolve().parent.parent
 ZIEL = WURZEL / "_site"
-DATEIEN = ["netzentgelte.json", "eeg-reduktionen.json", "abgaben.json"]
+DATEIEN = ["netzentgelte.json", "eeg-reduktionen.json", "abgaben.json", "netzbetreiber.json"]
 
 
 def git(*a):

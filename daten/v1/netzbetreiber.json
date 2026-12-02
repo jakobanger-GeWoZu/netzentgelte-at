@@ -1,0 +1,1630 @@
+{
+  "schema": "netzentgelte-at/netzbetreiber/v1",
+  "beschreibung": "Netzbetreiber Strom mit Nummer (Stellen 3–8 der Zählpunktnummer, z. B. AT002000) und Netzbereich, nach dem die Netzentgelte gelten. Nicht amtlich: zusammengeführt aus öffentlichen Listen; bestaetigt = in zwei Quellen gleich.",
+  "eintraege": [
+    {
+      "id": "AT001000",
+      "nummer": "AT001000",
+      "name": "Wiener Netze GmbH",
+      "bundesland": "Wien",
+      "netzbereich": "wien",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "neoom: Netzbetreiberliste",
+        "url": "https://wissen.neoom.com/netzbetreiberliste",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT002000",
+      "nummer": "AT002000",
+      "name": "Netz Niederösterreich GmbH",
+      "bundesland": "Niederösterreich",
+      "netzbereich": "niederoesterreich",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "neoom: Netzbetreiberliste",
+        "url": "https://wissen.neoom.com/netzbetreiberliste",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT002110",
+      "nummer": "AT002110",
+      "name": "Stadtwerke Amstetten GmbH",
+      "bundesland": "Niederösterreich",
+      "netzbereich": "niederoesterreich",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT002120",
+      "nummer": "AT002120",
+      "name": "Licht- u. Kraftstromvertrieb d. Marktgemeinde Göstling a.d. Ybbs",
+      "bundesland": "Niederösterreich",
+      "netzbereich": "niederoesterreich",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT002130",
+      "nummer": "AT002130",
+      "name": "Licht- und Kraftvertrieb der Gemeinde Hollenstein",
+      "bundesland": "Niederösterreich",
+      "netzbereich": "niederoesterreich",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT002210",
+      "nummer": "AT002210",
+      "name": "Elektrizitätswerke Eisenhuber GmbH & CO KG",
+      "bundesland": "Niederösterreich",
+      "netzbereich": "niederoesterreich",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT002220",
+      "nummer": "AT002220",
+      "name": "Anton Kittel Mühle Plaika GmbH",
+      "bundesland": "Niederösterreich",
+      "netzbereich": "niederoesterreich",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT002230",
+      "nummer": "AT002230",
+      "name": "wüsterstrom E-Werk GmbH",
+      "bundesland": "Niederösterreich",
+      "netzbereich": "niederoesterreich",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT002250",
+      "nummer": "AT002250",
+      "name": "E-Werk Schwaighofer GmbH",
+      "bundesland": "Niederösterreich",
+      "netzbereich": "niederoesterreich",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT002270",
+      "nummer": "AT002270",
+      "name": "Polsterer Kerres Ruttin Holding GmbH",
+      "bundesland": "Niederösterreich",
+      "netzbereich": "niederoesterreich",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT002280",
+      "nummer": "AT002280",
+      "name": "Forstverwaltung Seehof GmbH",
+      "bundesland": "Niederösterreich",
+      "netzbereich": "niederoesterreich",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT002300",
+      "nummer": "AT002300",
+      "name": "Licht- und Kraftstromvertrieb der Gemeinde Opponit",
+      "bundesland": "Niederösterreich",
+      "netzbereich": "niederoesterreich",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT002400",
+      "nummer": "AT002400",
+      "name": "H. Polsterer u. Mitgesellschafter Ges.n.b.R.",
+      "bundesland": "Niederösterreich",
+      "netzbereich": "niederoesterreich",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT002900",
+      "nummer": "AT002900",
+      "name": "E-Werk Sarmingstein, Ing. H. Engelmann",
+      "bundesland": "Niederösterreich",
+      "netzbereich": "niederoesterreich",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT002910",
+      "nummer": "AT002910",
+      "name": "Elektrizitätswerk Clam Carl-Philip Clam-Martinic",
+      "bundesland": "Niederösterreich",
+      "netzbereich": "niederoesterreich",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT003000",
+      "nummer": "AT003000",
+      "name": "Netz Oberösterreich GmbH",
+      "bundesland": "Oberösterreich",
+      "netzbereich": "oberoesterreich",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "neoom: Netzbetreiberliste",
+        "url": "https://wissen.neoom.com/netzbetreiberliste",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT003100",
+      "nummer": "AT003100",
+      "name": "LINZ NETZ GmbH",
+      "bundesland": "Oberösterreich",
+      "netzbereich": "linz",
+      "herleitung": "eigener Netzbereich laut SNE-V/SNT-V",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "neoom: Netzbetreiberliste",
+        "url": "https://wissen.neoom.com/netzbetreiberliste",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT003200",
+      "nummer": "AT003200",
+      "name": "Energie Ried Gesellschaft m.b.H.",
+      "bundesland": "Oberösterreich",
+      "netzbereich": "oberoesterreich",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT003300",
+      "nummer": "AT003300",
+      "name": "eww ag",
+      "bundesland": "Oberösterreich",
+      "netzbereich": "oberoesterreich",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "neoom: Netzbetreiberliste",
+        "url": "https://wissen.neoom.com/netzbetreiberliste",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT003310",
+      "nummer": "AT003310",
+      "name": "Elektrizitätswerk Perg GmbH",
+      "bundesland": "Oberösterreich",
+      "netzbereich": "oberoesterreich",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT003460",
+      "nummer": "AT003460",
+      "name": "Ebner Strom GmbH",
+      "bundesland": "Oberösterreich",
+      "netzbereich": "oberoesterreich",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT003470",
+      "nummer": "AT003470",
+      "name": "KARLSTROM e.U",
+      "bundesland": "Oberösterreich",
+      "netzbereich": "oberoesterreich",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT003510",
+      "nummer": "AT003510",
+      "name": "Kraftwerk Glatzing-Rüstdorf eGen",
+      "bundesland": "Oberösterreich",
+      "netzbereich": "oberoesterreich",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT003520",
+      "nummer": "AT003520",
+      "name": "K.u.F. Drack Gesellschaft m.b.H. & Co.KG",
+      "bundesland": "Oberösterreich",
+      "netzbereich": "oberoesterreich",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT003540",
+      "nummer": "AT003540",
+      "name": "Revertera'sches Elektrizitätswerk",
+      "bundesland": "Oberösterreich",
+      "netzbereich": "oberoesterreich",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT003570",
+      "nummer": "AT003570",
+      "name": "EVU Mathe Gerald e.U.",
+      "bundesland": "Oberösterreich",
+      "netzbereich": "oberoesterreich",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT003580",
+      "nummer": "AT003580",
+      "name": "Energieversorgungs GmbH",
+      "bundesland": "Oberösterreich",
+      "netzbereich": "oberoesterreich",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT003590",
+      "nummer": "AT003590",
+      "name": "E-Werk Ranklleiten",
+      "bundesland": "Oberösterreich",
+      "netzbereich": "oberoesterreich",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT003900",
+      "nummer": "AT003900",
+      "name": "E-Werk Altenfelden GmbH",
+      "bundesland": "Oberösterreich",
+      "netzbereich": "oberoesterreich",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT003910",
+      "nummer": "AT003910",
+      "name": "E-Werk Redlmühle B. Drack Elektrotechnik",
+      "bundesland": "Oberösterreich",
+      "netzbereich": "oberoesterreich",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT003920",
+      "nummer": "AT003920",
+      "name": "E-Werk Dietrichschlag eingetragene Genossenschaft",
+      "bundesland": "Oberösterreich",
+      "netzbereich": "oberoesterreich",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT004000",
+      "nummer": "AT004000",
+      "name": "Salzburg Netz GmbH",
+      "bundesland": "Salzburg",
+      "netzbereich": "salzburg",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "neoom: Netzbetreiberliste",
+        "url": "https://wissen.neoom.com/netzbetreiberliste",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT004110",
+      "nummer": "AT004110",
+      "name": "Elektrizitätswerk Bad Hofgastein Ges.m.b.H.",
+      "bundesland": "Salzburg",
+      "netzbereich": "salzburg",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT004120",
+      "nummer": "AT004120",
+      "name": "Lichtgenossenschaft Neukirchen eGen",
+      "bundesland": "Salzburg",
+      "netzbereich": "salzburg",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT005000",
+      "nummer": "AT005000",
+      "name": "TINETZ-Tiroler Netze GmbH",
+      "bundesland": "Tirol",
+      "netzbereich": "tirol",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "neoom: Netzbetreiberliste",
+        "url": "https://wissen.neoom.com/netzbetreiberliste",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT005100",
+      "nummer": "AT005100",
+      "name": "Innsbrucker Kommunalbetriebe AG",
+      "bundesland": "Tirol",
+      "netzbereich": "innsbruck",
+      "herleitung": "eigener Netzbereich laut SNE-V/SNT-V",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "neoom: Netzbetreiberliste",
+        "url": "https://wissen.neoom.com/netzbetreiberliste",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT005110",
+      "nummer": "AT005110",
+      "name": "Elektrizitätswerke Reutte AG",
+      "bundesland": "Tirol",
+      "netzbereich": "tirol",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT005120",
+      "nummer": "AT005120",
+      "name": "HALLAG Kommunale GmbH",
+      "bundesland": "Tirol",
+      "netzbereich": "tirol",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": true,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich / neoom: Netzbetreiberliste",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT005130",
+      "nummer": "AT005130",
+      "name": "Stadtwerke Kitzbühel",
+      "bundesland": "Tirol",
+      "netzbereich": "tirol",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT005140",
+      "nummer": "AT005140",
+      "name": "Stadtwerke Kufstein Ges.m.b.H.",
+      "bundesland": "Tirol",
+      "netzbereich": "tirol",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT005150",
+      "nummer": "AT005150",
+      "name": "Stadtwerke Schwaz GmbH",
+      "bundesland": "Tirol",
+      "netzbereich": "tirol",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT005160",
+      "nummer": "AT005160",
+      "name": "Stadtwerke Wörgl Ges.m.b.H.",
+      "bundesland": "Tirol",
+      "netzbereich": "tirol",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT005210",
+      "nummer": "AT005210",
+      "name": "Kraftwerke Haim KG",
+      "bundesland": "Tirol",
+      "netzbereich": "tirol",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT005320",
+      "nummer": "AT005320",
+      "name": "EWA Energie- und Wirtschaftsbetriebe der Gemeinde St. Anton GmbH",
+      "bundesland": "Tirol",
+      "netzbereich": "tirol",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT005330",
+      "nummer": "AT005330",
+      "name": "Kommunalbetriebe Hopfgarten Ges.m.b.H.",
+      "bundesland": "Tirol",
+      "netzbereich": "tirol",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT005350",
+      "nummer": "AT005350",
+      "name": "Elektrizitätswerk Kematen",
+      "bundesland": "Tirol",
+      "netzbereich": "tirol",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT005370",
+      "nummer": "AT005370",
+      "name": "Stadtwerke Imst",
+      "bundesland": "Tirol",
+      "netzbereich": "tirol",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT005460",
+      "nummer": "AT005460",
+      "name": "Elektrizitätswerk Prantl Ges.m.b.H. & Co. KG",
+      "bundesland": "Tirol",
+      "netzbereich": "tirol",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT005470",
+      "nummer": "AT005470",
+      "name": "E-Werk Stadler GmbH",
+      "bundesland": "Tirol",
+      "netzbereich": "tirol",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT005480",
+      "nummer": "AT005480",
+      "name": "Elektrizitätswerk Winkler GmbH",
+      "bundesland": "Tirol",
+      "netzbereich": "tirol",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT005490",
+      "nummer": "AT005490",
+      "name": "Elektrowerk Assling reg. Gen.m.b.H.",
+      "bundesland": "Tirol",
+      "netzbereich": "tirol",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT005530",
+      "nummer": "AT005530",
+      "name": "Gottfried Wolf GmbH",
+      "bundesland": "Tirol",
+      "netzbereich": "tirol",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT005540",
+      "nummer": "AT005540",
+      "name": "Elektrizitätswerk der Gemeinde Gries am Brenner",
+      "bundesland": "Tirol",
+      "netzbereich": "tirol",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT005600",
+      "nummer": "AT005600",
+      "name": "Elektrowerkgenossenschaft Hopfgarten",
+      "bundesland": "Tirol",
+      "netzbereich": "tirol",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT005610",
+      "nummer": "AT005610",
+      "name": "Wasserkraft Sölden eGen",
+      "bundesland": "Tirol",
+      "netzbereich": "tirol",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT005630",
+      "nummer": "AT005630",
+      "name": "Elektrogenossenschaft Weerberg",
+      "bundesland": "Tirol",
+      "netzbereich": "tirol",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT005650",
+      "nummer": "AT005650",
+      "name": "Kommunalbetriebe Rinn GmbH",
+      "bundesland": "Tirol",
+      "netzbereich": "tirol",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT005670",
+      "nummer": "AT005670",
+      "name": "Plövner Schmiede Betriebs GmbH",
+      "bundesland": "Tirol",
+      "netzbereich": "tirol",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT005690",
+      "nummer": "AT005690",
+      "name": "KW Reinisch GmbH",
+      "bundesland": "Tirol",
+      "netzbereich": "tirol",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT006000",
+      "nummer": "AT006000",
+      "name": "Vorarlberger Energienetze GmbH",
+      "bundesland": "Vorarlberg",
+      "netzbereich": "vorarlberg",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "neoom: Netzbetreiberliste",
+        "url": "https://wissen.neoom.com/netzbetreiberliste",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT006110",
+      "nummer": "AT006110",
+      "name": "Stadtwerke Feldkirch",
+      "bundesland": "Vorarlberg",
+      "netzbereich": "vorarlberg",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT006210",
+      "nummer": "AT006210",
+      "name": "Elektrizitätswerke Frastanz GmbH",
+      "bundesland": "Vorarlberg",
+      "netzbereich": "vorarlberg",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT006220",
+      "nummer": "AT006220",
+      "name": "Montafonerbahn AG",
+      "bundesland": "Vorarlberg",
+      "netzbereich": "vorarlberg",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT006240",
+      "nummer": "AT006240",
+      "name": "Getzner, Mutter & Cie. Ges.m.b.H. & Co KG",
+      "bundesland": "Vorarlberg",
+      "netzbereich": "vorarlberg",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT006250",
+      "nummer": "AT006250",
+      "name": "Alfenzwerke Elektrizitätserzeugung GmbH",
+      "bundesland": "Vorarlberg",
+      "netzbereich": "vorarlberg",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT007000",
+      "nummer": "AT007000",
+      "name": "KNG-Kärnten Netz GmbH",
+      "bundesland": "Kärnten",
+      "netzbereich": "kaernten",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "neoom: Netzbetreiberliste",
+        "url": "https://wissen.neoom.com/netzbetreiberliste",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT007100",
+      "nummer": "AT007100",
+      "name": "Energie Klagenfurt GmbH",
+      "bundesland": "Kärnten",
+      "netzbereich": "klagenfurt",
+      "herleitung": "eigener Netzbereich laut SNE-V/SNT-V",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "neoom: Netzbetreiberliste",
+        "url": "https://wissen.neoom.com/netzbetreiberliste",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT007240",
+      "nummer": "AT007240",
+      "name": "AAE Wasserkraft Gesellschaft m.b.H.",
+      "bundesland": "Kärnten",
+      "netzbereich": "kaernten",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT008000",
+      "nummer": "AT008000",
+      "name": "Energienetze Steiermark GmbH",
+      "bundesland": "Steiermark",
+      "netzbereich": "steiermark",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "neoom: Netzbetreiberliste",
+        "url": "https://wissen.neoom.com/netzbetreiberliste",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT008100",
+      "nummer": "AT008100",
+      "name": "Stromnetz Graz GmbH & Co KG",
+      "bundesland": "Steiermark",
+      "netzbereich": "graz",
+      "herleitung": "eigener Netzbereich laut SNE-V/SNT-V",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "neoom: Netzbetreiberliste",
+        "url": "https://wissen.neoom.com/netzbetreiberliste",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT008110",
+      "nummer": "AT008110",
+      "name": "Elektrizitätswerk der Stadtgemeinde Kindberg",
+      "bundesland": "Steiermark",
+      "netzbereich": "steiermark",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT008120",
+      "nummer": "AT008120",
+      "name": "Stadtwerke Voitsberg GmbH",
+      "bundesland": "Steiermark",
+      "netzbereich": "steiermark",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT008130",
+      "nummer": "AT008130",
+      "name": "Feistritzwerke-STEWEAG GmbH",
+      "bundesland": "Steiermark",
+      "netzbereich": "steiermark",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": true,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich / neoom: Netzbetreiberliste",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT008140",
+      "nummer": "AT008140",
+      "name": "Stadtwerke Bruck an der Mur",
+      "bundesland": "Steiermark",
+      "netzbereich": "steiermark",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT008150",
+      "nummer": "AT008150",
+      "name": "Stadtwerke Fürstenfeld GmbH",
+      "bundesland": "Steiermark",
+      "netzbereich": "steiermark",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT008160",
+      "nummer": "AT008160",
+      "name": "Stadtwerke Judenburg Aktiengesellschaft",
+      "bundesland": "Steiermark",
+      "netzbereich": "steiermark",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT008170",
+      "nummer": "AT008170",
+      "name": "Stadtwerke Kapfenberg GmbH",
+      "bundesland": "Steiermark",
+      "netzbereich": "steiermark",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT008180",
+      "nummer": "AT008180",
+      "name": "Stadtwerke Köflach GmbH",
+      "bundesland": "Steiermark",
+      "netzbereich": "steiermark",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT008190",
+      "nummer": "AT008190",
+      "name": "Stadtwerke Mürzzuschlag Gesellschaft m.b.H.",
+      "bundesland": "Steiermark",
+      "netzbereich": "steiermark",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT008210",
+      "nummer": "AT008210",
+      "name": "E-Werk Gösting Stromversorgungs GmbH",
+      "bundesland": "Steiermark",
+      "netzbereich": "steiermark",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT008250",
+      "nummer": "AT008250",
+      "name": "Klausbauer Wasser Kraft GesmbH. & Co KG",
+      "bundesland": "Steiermark",
+      "netzbereich": "steiermark",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT008310",
+      "nummer": "AT008310",
+      "name": "Bad Gleichenberger Energie GmbH",
+      "bundesland": "Steiermark",
+      "netzbereich": "steiermark",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT008330",
+      "nummer": "AT008330",
+      "name": "EVU der Marktgemeinde Niklasdorf",
+      "bundesland": "Steiermark",
+      "netzbereich": "steiermark",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT008350",
+      "nummer": "AT008350",
+      "name": "Städtische Betriebe Rottenmann GmbH",
+      "bundesland": "Steiermark",
+      "netzbereich": "steiermark",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT008360",
+      "nummer": "AT008360",
+      "name": "EVU der Stadtgemeinde Mureck",
+      "bundesland": "Steiermark",
+      "netzbereich": "steiermark",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT008370",
+      "nummer": "AT008370",
+      "name": "Elektrizitätswerk Mürzsteg",
+      "bundesland": "Steiermark",
+      "netzbereich": "steiermark",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT008390",
+      "nummer": "AT008390",
+      "name": "EVU der Marktgemeinde Eibiswald",
+      "bundesland": "Steiermark",
+      "netzbereich": "steiermark",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT008410",
+      "nummer": "AT008410",
+      "name": "Ewerk der Marktgemeinde Unzmarkt-Frauenberg",
+      "bundesland": "Steiermark",
+      "netzbereich": "steiermark",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT008420",
+      "nummer": "AT008420",
+      "name": "Marktgemeinde Neumarkt Versorgungsbetriebsges.m.b.",
+      "bundesland": "Steiermark",
+      "netzbereich": "steiermark",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT008430",
+      "nummer": "AT008430",
+      "name": "Murauer Stadtwerke GmbH",
+      "bundesland": "Steiermark",
+      "netzbereich": "steiermark",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT008440",
+      "nummer": "AT008440",
+      "name": "Stadtbetriebe Mariazell Gesellschaft m.b.H.",
+      "bundesland": "Steiermark",
+      "netzbereich": "steiermark",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT008460",
+      "nummer": "AT008460",
+      "name": "Friedrich Pölsler",
+      "bundesland": "Steiermark",
+      "netzbereich": "steiermark",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT008470",
+      "nummer": "AT008470",
+      "name": "Stadtwerke Hartberg Energieversorgungs-Ges.m.b.H.",
+      "bundesland": "Steiermark",
+      "netzbereich": "steiermark",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT008490",
+      "nummer": "AT008490",
+      "name": "Stadtwerke Trofaiach Ges.m.b.H.",
+      "bundesland": "Steiermark",
+      "netzbereich": "steiermark",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT008510",
+      "nummer": "AT008510",
+      "name": "Elektrizitätsgenossenschaft Laintal eGen",
+      "bundesland": "Steiermark",
+      "netzbereich": "steiermark",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT008540",
+      "nummer": "AT008540",
+      "name": "E-Werk Sigl GmbH & Co KG",
+      "bundesland": "Steiermark",
+      "netzbereich": "steiermark",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT008550",
+      "nummer": "AT008550",
+      "name": "Andreas Braunstein",
+      "bundesland": "Steiermark",
+      "netzbereich": "steiermark",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT008560",
+      "nummer": "AT008560",
+      "name": "ENVESTA Energie- und Dienstleistungs GmbH",
+      "bundesland": "Steiermark",
+      "netzbereich": "steiermark",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT008570",
+      "nummer": "AT008570",
+      "name": "Elektrizitätswerk Fernitz Ing. Franz Purkarthofer",
+      "bundesland": "Steiermark",
+      "netzbereich": "steiermark",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT008580",
+      "nummer": "AT008580",
+      "name": "Energieversorgungsunternehmen der Florian Lugitsch Gruppe GmbH",
+      "bundesland": "Steiermark",
+      "netzbereich": "steiermark",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT008620",
+      "nummer": "AT008620",
+      "name": "Elektrizitätswerk Gröbming KG",
+      "bundesland": "Steiermark",
+      "netzbereich": "steiermark",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT008630",
+      "nummer": "AT008630",
+      "name": "P.K. Energieversorgungs-GmbH",
+      "bundesland": "Steiermark",
+      "netzbereich": "steiermark",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT008650",
+      "nummer": "AT008650",
+      "name": "Elektrizitätswerk Mariahof GmbH",
+      "bundesland": "Steiermark",
+      "netzbereich": "steiermark",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT008690",
+      "nummer": "AT008690",
+      "name": "Gertraud Schafler GmbH",
+      "bundesland": "Steiermark",
+      "netzbereich": "steiermark",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT008720",
+      "nummer": "AT008720",
+      "name": "Elektrowerk Schöder GmbH",
+      "bundesland": "Steiermark",
+      "netzbereich": "steiermark",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT008730",
+      "nummer": "AT008730",
+      "name": "E-Werk Ebner GesmbH",
+      "bundesland": "Steiermark",
+      "netzbereich": "steiermark",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT008740",
+      "nummer": "AT008740",
+      "name": "E-Werk Gleinstätten GmbH",
+      "bundesland": "Steiermark",
+      "netzbereich": "steiermark",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT008770",
+      "nummer": "AT008770",
+      "name": "Feistritzthaler Elektrizitätswerk eGen",
+      "bundesland": "Steiermark",
+      "netzbereich": "steiermark",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT008850",
+      "nummer": "AT008850",
+      "name": "Schwarz, Wagendorffer & Co. Elektrizitätswerk GmbH",
+      "bundesland": "Steiermark",
+      "netzbereich": "steiermark",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT008910",
+      "nummer": "AT008910",
+      "name": "E-Werk Stubenberg reg.GenmbH",
+      "bundesland": "Steiermark",
+      "netzbereich": "steiermark",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT008930",
+      "nummer": "AT008930",
+      "name": "Joh. Pengg Holding Gesellschaft m.b.H.",
+      "bundesland": "Steiermark",
+      "netzbereich": "steiermark",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT008950",
+      "nummer": "AT008950",
+      "name": "E-Werk Piwetz",
+      "bundesland": "Steiermark",
+      "netzbereich": "steiermark",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT008970",
+      "nummer": "AT008970",
+      "name": "Kraut E-Werk KG",
+      "bundesland": "Steiermark",
+      "netzbereich": "steiermark",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT008990",
+      "nummer": "AT008990",
+      "name": "Mag. Engelbert Tassotti",
+      "bundesland": "Steiermark",
+      "netzbereich": "steiermark",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT009000",
+      "nummer": "AT009000",
+      "name": "Netz Burgenland GmbH",
+      "bundesland": "Burgenland",
+      "netzbereich": "burgenland",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "neoom: Netzbetreiberliste",
+        "url": "https://wissen.neoom.com/netzbetreiberliste",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    },
+    {
+      "id": "AT009220",
+      "nummer": "AT009220",
+      "name": "Energie Güssing GesmbH",
+      "bundesland": "Burgenland",
+      "netzbereich": "burgenland",
+      "herleitung": "Netzbereich des Bundeslandes",
+      "bestaetigt": false,
+      "quelle": {
+        "titel": "LokalKraft: Netzbetreiber in Österreich",
+        "url": "https://lokalkraft.at/netzbetreiber",
+        "fundstelle": "Nummer = Stellen 3 bis 8 der Zählpunktnummer"
+      }
+    }
+  ]
+}
