@@ -43,7 +43,7 @@ Programm den Netzbereich einmal abfragen und sich merken.
 
 ## Wie neue Werte hineinkommen
 
-1. Ein **Wächter** (GitHub Actions, täglich) fragt das [RIS](https://ris.bka.gv.at/UI/Ogd.aspx) nach neuen Fassungen der Verordnungen. Gibt es eine, entsteht ein Issue (Label `ris`). Solange es offen ist, steht die Verordnung in `index.json` unter `offene_verordnungen`, damit Programme „Neue Verordnung erschienen, Werte noch nicht eingetragen“ anzeigen können.
+1. Ein **Wächter** (GitHub Actions, täglich) fragt das [RIS](https://ris.bka.gv.at/UI/Ogd.aspx) nach neuen Fassungen der Verordnungen. Er sucht zum einen nach Titeln (neue Verordnungen) und überwacht zum anderen die **geltende Fassung** einzelner Paragrafen (Elektrizitätsabgabegesetz, Erneuerbaren-Ausbau-Gesetz §§ 73–80, Systemnutzungsentgelte-Verordnung). So fallen auch Senkungen oder Aussetzungen auf, die in Sammelgesetzen mit anderem Titel stehen (z. B. Budgetbegleitgesetz). Bekannte Fassungen stehen in `waechter/bekannt.json`. Gibt es eine, entsteht ein Issue (Label `ris`). Solange es offen ist, steht die Verordnung in `index.json` unter `offene_verordnungen`, damit Programme „Neue Verordnung erschienen, Werte noch nicht eingetragen“ anzeigen können.
 2. Die Werte werden aus dem amtlichen PDF übertragen und als **Pull Request** eingereicht. `werkzeuge/pruefen.py` prüft Format, Einheiten, Lücken und Überschneidungen und schreibt die geänderten Werte als Kommentar in den Pull Request.
 3. Nach dem Merge wird veröffentlicht. **Übernommen wird nirgends automatisch:** Die Programme melden neue Werte, und jede Energiegemeinschaft prüft und übernimmt sie selbst (in eegabrechnung unter Einstellungen › Kostenvergleich mit „Übernehmen“, „Eigene Werte eintragen“ oder „Später“).
 

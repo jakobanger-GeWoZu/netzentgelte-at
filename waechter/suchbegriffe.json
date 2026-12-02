@@ -1,5 +1,5 @@
 {
-  "beschreibung": "Titel, nach denen der Wächter im RIS (Bundesgesetzblatt authentisch, Teil II und I) sucht. Jeder Treffer, für den es noch kein Issue gibt, löst ein Issue und eine Mail aus.",
+  "beschreibung": "Titel, nach denen der Wächter im RIS (Bundesgesetzblatt authentisch) sucht, und Gesetze/Verordnungen, deren geltende Fassung er überwacht. Jede neue Fassung eines überwachten Paragrafen löst ein Issue aus, auch wenn die Änderung in einem Sammelgesetz mit anderem Titel steckt (z. B. Budgetbegleitgesetz).",
   "titel": [
     "Systemnutzungsentgelte",
     "Systemnutzungstarife",
@@ -7,5 +7,29 @@
     "Erneuerbaren-Förderpauschale",
     "Elektrizitätsabgabe"
   ],
-  "ab_datum": "2025-01-01"
+  "ab_datum": "2025-01-01",
+  "geltende_fassungen": [
+    {
+      "gesetzesnummer": "10005027",
+      "name": "Elektrizitätsabgabegesetz",
+      "paragrafen": null
+    },
+    {
+      "gesetzesnummer": "20011619",
+      "name": "Erneuerbaren-Ausbau-Gesetz (Förderpauschale, Förderbeitrag, Energiegemeinschaften)",
+      "paragrafen": [
+        "§ 73",
+        "§ 74",
+        "§ 75",
+        "§ 76",
+        "§ 79",
+        "§ 80"
+      ]
+    },
+    {
+      "gesetzesnummer": "20010107",
+      "name": "Systemnutzungsentgelte-Verordnung 2018",
+      "paragrafen": null
+    }
+  ]
 }
