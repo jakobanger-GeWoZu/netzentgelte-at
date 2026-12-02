@@ -1,5 +1,2809 @@
 {
   "schema": "netzentgelte-at/netzentgelte/v1",
   "beschreibung": "Netznutzungs-, Netzverlust- und Leistungsentgelte je Netzbereich und Netzebene, netto ohne USt.",
-  "eintraege": []
+  "eintraege": [
+    {
+      "id": "burgenland-ne3-leistungsgemessen-2027-entwurf",
+      "netzbereich": "burgenland",
+      "netzebene": 3,
+      "messart": "leistungsgemessen",
+      "arbeitspreis_ct_kwh": 0.84,
+      "leistungspreis_ct_kw": 357.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.0,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 2 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "kaernten-ne3-leistungsgemessen-2027-entwurf",
+      "netzbereich": "kaernten",
+      "netzebene": 3,
+      "messart": "leistungsgemessen",
+      "arbeitspreis_ct_kwh": 0.98,
+      "leistungspreis_ct_kw": 498.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.221,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 2 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "niederoesterreich-ne3-leistungsgemessen-2027-entwurf",
+      "netzbereich": "niederoesterreich",
+      "netzebene": 3,
+      "messart": "leistungsgemessen",
+      "arbeitspreis_ct_kwh": 0.67,
+      "leistungspreis_ct_kw": 356.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.082,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 2 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "oberoesterreich-ne3-leistungsgemessen-2027-entwurf",
+      "netzbereich": "oberoesterreich",
+      "netzebene": 3,
+      "messart": "leistungsgemessen",
+      "arbeitspreis_ct_kwh": 0.46,
+      "leistungspreis_ct_kw": 201.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.102,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 2 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "salzburg-ne3-leistungsgemessen-2027-entwurf",
+      "netzbereich": "salzburg",
+      "netzebene": 3,
+      "messart": "leistungsgemessen",
+      "arbeitspreis_ct_kwh": 0.59,
+      "leistungspreis_ct_kw": 343.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.146,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 2 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "steiermark-ne3-leistungsgemessen-2027-entwurf",
+      "netzbereich": "steiermark",
+      "netzebene": 3,
+      "messart": "leistungsgemessen",
+      "arbeitspreis_ct_kwh": 0.6,
+      "leistungspreis_ct_kw": 276.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.145,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 2 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "tirol-ne3-leistungsgemessen-2027-entwurf",
+      "netzbereich": "tirol",
+      "netzebene": 3,
+      "messart": "leistungsgemessen",
+      "arbeitspreis_ct_kwh": 0.69,
+      "leistungspreis_ct_kw": 355.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.086,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 2 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "vorarlberg-ne3-leistungsgemessen-2027-entwurf",
+      "netzbereich": "vorarlberg",
+      "netzebene": 3,
+      "messart": "leistungsgemessen",
+      "arbeitspreis_ct_kwh": 0.43,
+      "leistungspreis_ct_kw": 145.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.074,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 2 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "wien-ne3-leistungsgemessen-2027-entwurf",
+      "netzbereich": "wien",
+      "netzebene": 3,
+      "messart": "leistungsgemessen",
+      "arbeitspreis_ct_kwh": 0.47,
+      "leistungspreis_ct_kw": 308.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.092,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 2 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "burgenland-ne4-leistungsgemessen-2027-entwurf",
+      "netzbereich": "burgenland",
+      "netzebene": 4,
+      "messart": "leistungsgemessen",
+      "arbeitspreis_ct_kwh": 1.75,
+      "leistungspreis_ct_kw": 617.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.0,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 3 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "kaernten-ne4-leistungsgemessen-2027-entwurf",
+      "netzbereich": "kaernten",
+      "netzebene": 4,
+      "messart": "leistungsgemessen",
+      "arbeitspreis_ct_kwh": 1.06,
+      "leistungspreis_ct_kw": 583.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.248,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 3 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "klagenfurt-ne4-leistungsgemessen-2027-entwurf",
+      "netzbereich": "klagenfurt",
+      "netzebene": 4,
+      "messart": "leistungsgemessen",
+      "arbeitspreis_ct_kwh": 1.2,
+      "leistungspreis_ct_kw": 353.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.184,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 3 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "niederoesterreich-ne4-leistungsgemessen-2027-entwurf",
+      "netzbereich": "niederoesterreich",
+      "netzebene": 4,
+      "messart": "leistungsgemessen",
+      "arbeitspreis_ct_kwh": 0.91,
+      "leistungspreis_ct_kw": 419.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.096,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 3 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "oberoesterreich-ne4-leistungsgemessen-2027-entwurf",
+      "netzbereich": "oberoesterreich",
+      "netzebene": 4,
+      "messart": "leistungsgemessen",
+      "arbeitspreis_ct_kwh": 0.95,
+      "leistungspreis_ct_kw": 311.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.125,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 3 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "linz-ne4-leistungsgemessen-2027-entwurf",
+      "netzbereich": "linz",
+      "netzebene": 4,
+      "messart": "leistungsgemessen",
+      "arbeitspreis_ct_kwh": 1.03,
+      "leistungspreis_ct_kw": 382.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.043,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 3 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "salzburg-ne4-leistungsgemessen-2027-entwurf",
+      "netzbereich": "salzburg",
+      "netzebene": 4,
+      "messart": "leistungsgemessen",
+      "arbeitspreis_ct_kwh": 0.97,
+      "leistungspreis_ct_kw": 372.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.191,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 3 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "steiermark-ne4-leistungsgemessen-2027-entwurf",
+      "netzbereich": "steiermark",
+      "netzebene": 4,
+      "messart": "leistungsgemessen",
+      "arbeitspreis_ct_kwh": 1.14,
+      "leistungspreis_ct_kw": 341.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.153,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 3 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "tirol-ne4-leistungsgemessen-2027-entwurf",
+      "netzbereich": "tirol",
+      "netzebene": 4,
+      "messart": "leistungsgemessen",
+      "arbeitspreis_ct_kwh": 1.02,
+      "leistungspreis_ct_kw": 478.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.186,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 3 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "innsbruck-ne4-leistungsgemessen-2027-entwurf",
+      "netzbereich": "innsbruck",
+      "netzebene": 4,
+      "messart": "leistungsgemessen",
+      "arbeitspreis_ct_kwh": 1.71,
+      "leistungspreis_ct_kw": 390.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.105,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 3 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "vorarlberg-ne4-leistungsgemessen-2027-entwurf",
+      "netzbereich": "vorarlberg",
+      "netzebene": 4,
+      "messart": "leistungsgemessen",
+      "arbeitspreis_ct_kwh": 0.81,
+      "leistungspreis_ct_kw": 196.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.1,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 3 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "wien-ne4-leistungsgemessen-2027-entwurf",
+      "netzbereich": "wien",
+      "netzebene": 4,
+      "messart": "leistungsgemessen",
+      "arbeitspreis_ct_kwh": 0.69,
+      "leistungspreis_ct_kw": 347.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.12,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 3 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "burgenland-ne5-leistungsgemessen-2027-entwurf",
+      "netzbereich": "burgenland",
+      "netzebene": 5,
+      "messart": "leistungsgemessen",
+      "arbeitspreis_ct_kwh": 2.98,
+      "leistungspreis_ct_kw": 838.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.0,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 4 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "burgenland-ne5-unterbrechbar-2027-entwurf",
+      "netzbereich": "burgenland",
+      "netzebene": 5,
+      "messart": "unterbrechbar",
+      "arbeitspreis_ct_kwh": 2.98,
+      "netzverlust_ct_kwh": 0.0,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 4 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "kaernten-ne5-leistungsgemessen-2027-entwurf",
+      "netzbereich": "kaernten",
+      "netzebene": 5,
+      "messart": "leistungsgemessen",
+      "arbeitspreis_ct_kwh": 2.29,
+      "leistungspreis_ct_kw": 682.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.294,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 4 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "klagenfurt-ne5-leistungsgemessen-2027-entwurf",
+      "netzbereich": "klagenfurt",
+      "netzebene": 5,
+      "messart": "leistungsgemessen",
+      "arbeitspreis_ct_kwh": 1.9,
+      "leistungspreis_ct_kw": 627.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.308,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 4 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "klagenfurt-ne5-unterbrechbar-2027-entwurf",
+      "netzbereich": "klagenfurt",
+      "netzebene": 5,
+      "messart": "unterbrechbar",
+      "arbeitspreis_ct_kwh": 1.9,
+      "netzverlust_ct_kwh": 0.308,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 4 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "niederoesterreich-ne5-leistungsgemessen-2027-entwurf",
+      "netzbereich": "niederoesterreich",
+      "netzebene": 5,
+      "messart": "leistungsgemessen",
+      "arbeitspreis_ct_kwh": 1.35,
+      "leistungspreis_ct_kw": 544.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.148,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 4 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "niederoesterreich-ne5-unterbrechbar-2027-entwurf",
+      "netzbereich": "niederoesterreich",
+      "netzebene": 5,
+      "messart": "unterbrechbar",
+      "arbeitspreis_ct_kwh": 1.38,
+      "netzverlust_ct_kwh": 0.148,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 4 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "oberoesterreich-ne5-leistungsgemessen-2027-entwurf",
+      "netzbereich": "oberoesterreich",
+      "netzebene": 5,
+      "messart": "leistungsgemessen",
+      "arbeitspreis_ct_kwh": 1.24,
+      "leistungspreis_ct_kw": 462.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.208,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 4 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "linz-ne5-leistungsgemessen-2027-entwurf",
+      "netzbereich": "linz",
+      "netzebene": 5,
+      "messart": "leistungsgemessen",
+      "arbeitspreis_ct_kwh": 1.46,
+      "leistungspreis_ct_kw": 507.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.081,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 4 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "salzburg-ne5-leistungsgemessen-2027-entwurf",
+      "netzbereich": "salzburg",
+      "netzebene": 5,
+      "messart": "leistungsgemessen",
+      "arbeitspreis_ct_kwh": 1.65,
+      "leistungspreis_ct_kw": 524.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.251,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 4 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "steiermark-ne5-leistungsgemessen-2027-entwurf",
+      "netzbereich": "steiermark",
+      "netzebene": 5,
+      "messart": "leistungsgemessen",
+      "arbeitspreis_ct_kwh": 1.8,
+      "leistungspreis_ct_kw": 463.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.156,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 4 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "graz-ne5-leistungsgemessen-2027-entwurf",
+      "netzbereich": "graz",
+      "netzebene": 5,
+      "messart": "leistungsgemessen",
+      "arbeitspreis_ct_kwh": 1.47,
+      "leistungspreis_ct_kw": 373.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.267,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 4 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "tirol-ne5-leistungsgemessen-2027-entwurf",
+      "netzbereich": "tirol",
+      "netzebene": 5,
+      "messart": "leistungsgemessen",
+      "arbeitspreis_ct_kwh": 1.61,
+      "leistungspreis_ct_kw": 515.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.283,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 4 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "innsbruck-ne5-leistungsgemessen-2027-entwurf",
+      "netzbereich": "innsbruck",
+      "netzebene": 5,
+      "messart": "leistungsgemessen",
+      "arbeitspreis_ct_kwh": 2.47,
+      "leistungspreis_ct_kw": 391.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.137,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 4 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "vorarlberg-ne5-leistungsgemessen-2027-entwurf",
+      "netzbereich": "vorarlberg",
+      "netzebene": 5,
+      "messart": "leistungsgemessen",
+      "arbeitspreis_ct_kwh": 1.43,
+      "leistungspreis_ct_kw": 289.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.151,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 4 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "wien-ne5-leistungsgemessen-2027-entwurf",
+      "netzbereich": "wien",
+      "netzebene": 5,
+      "messart": "leistungsgemessen",
+      "arbeitspreis_ct_kwh": 1.26,
+      "leistungspreis_ct_kw": 443.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.147,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 4 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "kleinwalsertal-ne5-leistungsgemessen-2027-entwurf",
+      "netzbereich": "kleinwalsertal",
+      "netzebene": 5,
+      "messart": "leistungsgemessen",
+      "arbeitspreis_ct_kwh": 7.93,
+      "leistungspreis_ct_kw": 615.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.131,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 4 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "burgenland-ne6-leistungsgemessen-2027-entwurf",
+      "netzbereich": "burgenland",
+      "netzebene": 6,
+      "messart": "leistungsgemessen",
+      "arbeitspreis_ct_kwh": 3.79,
+      "leistungspreis_ct_kw": 733.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.0,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 5 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "burgenland-ne6-unterbrechbar-2027-entwurf",
+      "netzbereich": "burgenland",
+      "netzebene": 6,
+      "messart": "unterbrechbar",
+      "arbeitspreis_ct_kwh": 3.79,
+      "netzverlust_ct_kwh": 0.0,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 5 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "kaernten-ne6-leistungsgemessen-2027-entwurf",
+      "netzbereich": "kaernten",
+      "netzebene": 6,
+      "messart": "leistungsgemessen",
+      "arbeitspreis_ct_kwh": 2.54,
+      "leistungspreis_ct_kw": 667.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.544,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 5 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "klagenfurt-ne6-leistungsgemessen-2027-entwurf",
+      "netzbereich": "klagenfurt",
+      "netzebene": 6,
+      "messart": "leistungsgemessen",
+      "arbeitspreis_ct_kwh": 2.7,
+      "leistungspreis_ct_kw": 606.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.481,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 5 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "klagenfurt-ne6-unterbrechbar-2027-entwurf",
+      "netzbereich": "klagenfurt",
+      "netzebene": 6,
+      "messart": "unterbrechbar",
+      "arbeitspreis_ct_kwh": 2.83,
+      "netzverlust_ct_kwh": 0.481,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 5 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "niederoesterreich-ne6-leistungsgemessen-2027-entwurf",
+      "netzbereich": "niederoesterreich",
+      "netzebene": 6,
+      "messart": "leistungsgemessen",
+      "arbeitspreis_ct_kwh": 2.2,
+      "leistungspreis_ct_kw": 532.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.227,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 5 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "niederoesterreich-ne6-unterbrechbar-2027-entwurf",
+      "netzbereich": "niederoesterreich",
+      "netzebene": 6,
+      "messart": "unterbrechbar",
+      "arbeitspreis_ct_kwh": 2.36,
+      "netzverlust_ct_kwh": 0.227,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 5 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "oberoesterreich-ne6-leistungsgemessen-2027-entwurf",
+      "netzbereich": "oberoesterreich",
+      "netzebene": 6,
+      "messart": "leistungsgemessen",
+      "arbeitspreis_ct_kwh": 2.25,
+      "leistungspreis_ct_kw": 522.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.48,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 5 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "linz-ne6-leistungsgemessen-2027-entwurf",
+      "netzbereich": "linz",
+      "netzebene": 6,
+      "messart": "leistungsgemessen",
+      "arbeitspreis_ct_kwh": 2.77,
+      "leistungspreis_ct_kw": 538.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.209,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 5 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "salzburg-ne6-leistungsgemessen-2027-entwurf",
+      "netzbereich": "salzburg",
+      "netzebene": 6,
+      "messart": "leistungsgemessen",
+      "arbeitspreis_ct_kwh": 2.69,
+      "leistungspreis_ct_kw": 522.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.471,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 5 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "steiermark-ne6-leistungsgemessen-2027-entwurf",
+      "netzbereich": "steiermark",
+      "netzebene": 6,
+      "messart": "leistungsgemessen",
+      "arbeitspreis_ct_kwh": 2.63,
+      "leistungspreis_ct_kw": 500.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.246,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 5 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "steiermark-ne6-unterbrechbar-2027-entwurf",
+      "netzbereich": "steiermark",
+      "netzebene": 6,
+      "messart": "unterbrechbar",
+      "arbeitspreis_ct_kwh": 2.63,
+      "netzverlust_ct_kwh": 0.246,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 5 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "graz-ne6-leistungsgemessen-2027-entwurf",
+      "netzbereich": "graz",
+      "netzebene": 6,
+      "messart": "leistungsgemessen",
+      "arbeitspreis_ct_kwh": 1.97,
+      "leistungspreis_ct_kw": 334.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.355,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 5 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "tirol-ne6-leistungsgemessen-2027-entwurf",
+      "netzbereich": "tirol",
+      "netzebene": 6,
+      "messart": "leistungsgemessen",
+      "arbeitspreis_ct_kwh": 2.81,
+      "leistungspreis_ct_kw": 547.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.508,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 5 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "innsbruck-ne6-leistungsgemessen-2027-entwurf",
+      "netzbereich": "innsbruck",
+      "netzebene": 6,
+      "messart": "leistungsgemessen",
+      "arbeitspreis_ct_kwh": 3.02,
+      "leistungspreis_ct_kw": 470.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.288,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 5 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "vorarlberg-ne6-leistungsgemessen-2027-entwurf",
+      "netzbereich": "vorarlberg",
+      "netzebene": 6,
+      "messart": "leistungsgemessen",
+      "arbeitspreis_ct_kwh": 2.08,
+      "leistungspreis_ct_kw": 419.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.282,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 5 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "wien-ne6-leistungsgemessen-2027-entwurf",
+      "netzbereich": "wien",
+      "netzebene": 6,
+      "messart": "leistungsgemessen",
+      "arbeitspreis_ct_kwh": 1.85,
+      "leistungspreis_ct_kw": 476.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.258,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 5 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "kleinwalsertal-ne6-leistungsgemessen-2027-entwurf",
+      "netzbereich": "kleinwalsertal",
+      "netzebene": 6,
+      "messart": "leistungsgemessen",
+      "arbeitspreis_ct_kwh": 8.65,
+      "leistungspreis_ct_kw": 1153.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.26,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 5 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "kleinwalsertal-ne6-unterbrechbar-2027-entwurf",
+      "netzbereich": "kleinwalsertal",
+      "netzebene": 6,
+      "messart": "unterbrechbar",
+      "arbeitspreis_ct_kwh": 8.65,
+      "netzverlust_ct_kwh": 0.26,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 5 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "burgenland-ne7-leistungsgemessen_bis_10kw-neu-2027-entwurf",
+      "netzbereich": "burgenland",
+      "netzebene": 7,
+      "messart": "leistungsgemessen_bis_10kw",
+      "variante": "neues_verrechnungssystem",
+      "arbeitspreis_ct_kwh": 6.6,
+      "arbeitspreis_snap_winap_ct_kwh": 5.28,
+      "leistungspreis_ct_kw": 340.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.0,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "burgenland-ne7-leistungsgemessen_ueber_10kw-neu-2027-entwurf",
+      "netzbereich": "burgenland",
+      "netzebene": 7,
+      "messart": "leistungsgemessen_ueber_10kw",
+      "variante": "neues_verrechnungssystem",
+      "arbeitspreis_ct_kwh": 6.6,
+      "arbeitspreis_snap_winap_ct_kwh": 5.28,
+      "leistungspreis_ct_kw": 510.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.0,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "burgenland-ne7-unterbrechbar-neu-2027-entwurf",
+      "netzbereich": "burgenland",
+      "netzebene": 7,
+      "messart": "unterbrechbar",
+      "variante": "neues_verrechnungssystem",
+      "arbeitspreis_ct_kwh": 6.1,
+      "arbeitspreis_snap_winap_ct_kwh": 4.88,
+      "netzverlust_ct_kwh": 0.0,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "kaernten-ne7-leistungsgemessen_bis_10kw-neu-2027-entwurf",
+      "netzbereich": "kaernten",
+      "netzebene": 7,
+      "messart": "leistungsgemessen_bis_10kw",
+      "variante": "neues_verrechnungssystem",
+      "arbeitspreis_ct_kwh": 7.83,
+      "arbeitspreis_snap_winap_ct_kwh": 6.26,
+      "leistungspreis_ct_kw": 351.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.652,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "kaernten-ne7-leistungsgemessen_ueber_10kw-neu-2027-entwurf",
+      "netzbereich": "kaernten",
+      "netzebene": 7,
+      "messart": "leistungsgemessen_ueber_10kw",
+      "variante": "neues_verrechnungssystem",
+      "arbeitspreis_ct_kwh": 7.83,
+      "arbeitspreis_snap_winap_ct_kwh": 6.26,
+      "leistungspreis_ct_kw": 527.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.652,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "kaernten-ne7-unterbrechbar-neu-2027-entwurf",
+      "netzbereich": "kaernten",
+      "netzebene": 7,
+      "messart": "unterbrechbar",
+      "variante": "neues_verrechnungssystem",
+      "arbeitspreis_ct_kwh": 6.4,
+      "arbeitspreis_snap_winap_ct_kwh": 5.12,
+      "netzverlust_ct_kwh": 0.652,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "klagenfurt-ne7-leistungsgemessen_bis_10kw-neu-2027-entwurf",
+      "netzbereich": "klagenfurt",
+      "netzebene": 7,
+      "messart": "leistungsgemessen_bis_10kw",
+      "variante": "neues_verrechnungssystem",
+      "arbeitspreis_ct_kwh": 5.7,
+      "arbeitspreis_snap_winap_ct_kwh": 4.56,
+      "leistungspreis_ct_kw": 250.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.627,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "klagenfurt-ne7-leistungsgemessen_ueber_10kw-neu-2027-entwurf",
+      "netzbereich": "klagenfurt",
+      "netzebene": 7,
+      "messart": "leistungsgemessen_ueber_10kw",
+      "variante": "neues_verrechnungssystem",
+      "arbeitspreis_ct_kwh": 5.7,
+      "arbeitspreis_snap_winap_ct_kwh": 4.56,
+      "leistungspreis_ct_kw": 375.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.627,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "klagenfurt-ne7-unterbrechbar-neu-2027-entwurf",
+      "netzbereich": "klagenfurt",
+      "netzebene": 7,
+      "messart": "unterbrechbar",
+      "variante": "neues_verrechnungssystem",
+      "arbeitspreis_ct_kwh": 4.79,
+      "arbeitspreis_snap_winap_ct_kwh": 3.83,
+      "netzverlust_ct_kwh": 0.627,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "niederoesterreich-ne7-leistungsgemessen_bis_10kw-neu-2027-entwurf",
+      "netzbereich": "niederoesterreich",
+      "netzebene": 7,
+      "messart": "leistungsgemessen_bis_10kw",
+      "variante": "neues_verrechnungssystem",
+      "arbeitspreis_ct_kwh": 6.11,
+      "arbeitspreis_snap_winap_ct_kwh": 4.89,
+      "leistungspreis_ct_kw": 261.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.265,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "niederoesterreich-ne7-leistungsgemessen_ueber_10kw-neu-2027-entwurf",
+      "netzbereich": "niederoesterreich",
+      "netzebene": 7,
+      "messart": "leistungsgemessen_ueber_10kw",
+      "variante": "neues_verrechnungssystem",
+      "arbeitspreis_ct_kwh": 6.11,
+      "arbeitspreis_snap_winap_ct_kwh": 4.89,
+      "leistungspreis_ct_kw": 392.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.265,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "niederoesterreich-ne7-unterbrechbar-neu-2027-entwurf",
+      "netzbereich": "niederoesterreich",
+      "netzebene": 7,
+      "messart": "unterbrechbar",
+      "variante": "neues_verrechnungssystem",
+      "arbeitspreis_ct_kwh": 6.8,
+      "arbeitspreis_snap_winap_ct_kwh": 5.44,
+      "netzverlust_ct_kwh": 0.265,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "oberoesterreich-ne7-leistungsgemessen_bis_10kw-neu-2027-entwurf",
+      "netzbereich": "oberoesterreich",
+      "netzebene": 7,
+      "messart": "leistungsgemessen_bis_10kw",
+      "variante": "neues_verrechnungssystem",
+      "arbeitspreis_ct_kwh": 5.41,
+      "arbeitspreis_snap_winap_ct_kwh": 4.33,
+      "leistungspreis_ct_kw": 241.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.559,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "oberoesterreich-ne7-leistungsgemessen_ueber_10kw-neu-2027-entwurf",
+      "netzbereich": "oberoesterreich",
+      "netzebene": 7,
+      "messart": "leistungsgemessen_ueber_10kw",
+      "variante": "neues_verrechnungssystem",
+      "arbeitspreis_ct_kwh": 5.41,
+      "arbeitspreis_snap_winap_ct_kwh": 4.33,
+      "leistungspreis_ct_kw": 362.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.559,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "oberoesterreich-ne7-unterbrechbar-neu-2027-entwurf",
+      "netzbereich": "oberoesterreich",
+      "netzebene": 7,
+      "messart": "unterbrechbar",
+      "variante": "neues_verrechnungssystem",
+      "arbeitspreis_ct_kwh": 4.9,
+      "arbeitspreis_snap_winap_ct_kwh": 3.92,
+      "netzverlust_ct_kwh": 0.559,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "linz-ne7-leistungsgemessen_bis_10kw-neu-2027-entwurf",
+      "netzbereich": "linz",
+      "netzebene": 7,
+      "messart": "leistungsgemessen_bis_10kw",
+      "variante": "neues_verrechnungssystem",
+      "arbeitspreis_ct_kwh": 5.28,
+      "arbeitspreis_snap_winap_ct_kwh": 4.22,
+      "leistungspreis_ct_kw": 257.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.314,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "linz-ne7-leistungsgemessen_ueber_10kw-neu-2027-entwurf",
+      "netzbereich": "linz",
+      "netzebene": 7,
+      "messart": "leistungsgemessen_ueber_10kw",
+      "variante": "neues_verrechnungssystem",
+      "arbeitspreis_ct_kwh": 5.28,
+      "arbeitspreis_snap_winap_ct_kwh": 4.22,
+      "leistungspreis_ct_kw": 386.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.314,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "linz-ne7-unterbrechbar-neu-2027-entwurf",
+      "netzbereich": "linz",
+      "netzebene": 7,
+      "messart": "unterbrechbar",
+      "variante": "neues_verrechnungssystem",
+      "arbeitspreis_ct_kwh": 5.7,
+      "arbeitspreis_snap_winap_ct_kwh": 4.56,
+      "netzverlust_ct_kwh": 0.314,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "salzburg-ne7-leistungsgemessen_bis_10kw-neu-2027-entwurf",
+      "netzbereich": "salzburg",
+      "netzebene": 7,
+      "messart": "leistungsgemessen_bis_10kw",
+      "variante": "neues_verrechnungssystem",
+      "arbeitspreis_ct_kwh": 5.19,
+      "arbeitspreis_snap_winap_ct_kwh": 4.15,
+      "leistungspreis_ct_kw": 210.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.494,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "salzburg-ne7-leistungsgemessen_ueber_10kw-neu-2027-entwurf",
+      "netzbereich": "salzburg",
+      "netzebene": 7,
+      "messart": "leistungsgemessen_ueber_10kw",
+      "variante": "neues_verrechnungssystem",
+      "arbeitspreis_ct_kwh": 5.19,
+      "arbeitspreis_snap_winap_ct_kwh": 4.15,
+      "leistungspreis_ct_kw": 315.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.494,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "salzburg-ne7-unterbrechbar-neu-2027-entwurf",
+      "netzbereich": "salzburg",
+      "netzebene": 7,
+      "messart": "unterbrechbar",
+      "variante": "neues_verrechnungssystem",
+      "arbeitspreis_ct_kwh": 4.5,
+      "arbeitspreis_snap_winap_ct_kwh": 3.6,
+      "netzverlust_ct_kwh": 0.494,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "steiermark-ne7-leistungsgemessen_bis_10kw-neu-2027-entwurf",
+      "netzbereich": "steiermark",
+      "netzebene": 7,
+      "messart": "leistungsgemessen_bis_10kw",
+      "variante": "neues_verrechnungssystem",
+      "arbeitspreis_ct_kwh": 6.59,
+      "arbeitspreis_snap_winap_ct_kwh": 5.27,
+      "leistungspreis_ct_kw": 321.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.336,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "steiermark-ne7-leistungsgemessen_ueber_10kw-neu-2027-entwurf",
+      "netzbereich": "steiermark",
+      "netzebene": 7,
+      "messart": "leistungsgemessen_ueber_10kw",
+      "variante": "neues_verrechnungssystem",
+      "arbeitspreis_ct_kwh": 6.59,
+      "arbeitspreis_snap_winap_ct_kwh": 5.27,
+      "leistungspreis_ct_kw": 482.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.336,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "steiermark-ne7-unterbrechbar-neu-2027-entwurf",
+      "netzbereich": "steiermark",
+      "netzebene": 7,
+      "messart": "unterbrechbar",
+      "variante": "neues_verrechnungssystem",
+      "arbeitspreis_ct_kwh": 6.42,
+      "arbeitspreis_snap_winap_ct_kwh": 5.14,
+      "netzverlust_ct_kwh": 0.336,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "graz-ne7-leistungsgemessen_bis_10kw-neu-2027-entwurf",
+      "netzbereich": "graz",
+      "netzebene": 7,
+      "messart": "leistungsgemessen_bis_10kw",
+      "variante": "neues_verrechnungssystem",
+      "arbeitspreis_ct_kwh": 5.17,
+      "arbeitspreis_snap_winap_ct_kwh": 4.14,
+      "leistungspreis_ct_kw": 228.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.707,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "graz-ne7-leistungsgemessen_ueber_10kw-neu-2027-entwurf",
+      "netzbereich": "graz",
+      "netzebene": 7,
+      "messart": "leistungsgemessen_ueber_10kw",
+      "variante": "neues_verrechnungssystem",
+      "arbeitspreis_ct_kwh": 5.17,
+      "arbeitspreis_snap_winap_ct_kwh": 4.14,
+      "leistungspreis_ct_kw": 342.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.707,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "graz-ne7-unterbrechbar-neu-2027-entwurf",
+      "netzbereich": "graz",
+      "netzebene": 7,
+      "messart": "unterbrechbar",
+      "variante": "neues_verrechnungssystem",
+      "arbeitspreis_ct_kwh": 4.11,
+      "arbeitspreis_snap_winap_ct_kwh": 3.29,
+      "netzverlust_ct_kwh": 0.707,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "tirol-ne7-leistungsgemessen_bis_10kw-neu-2027-entwurf",
+      "netzbereich": "tirol",
+      "netzebene": 7,
+      "messart": "leistungsgemessen_bis_10kw",
+      "variante": "neues_verrechnungssystem",
+      "arbeitspreis_ct_kwh": 4.98,
+      "arbeitspreis_snap_winap_ct_kwh": 3.98,
+      "leistungspreis_ct_kw": 245.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.514,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "tirol-ne7-leistungsgemessen_ueber_10kw-neu-2027-entwurf",
+      "netzbereich": "tirol",
+      "netzebene": 7,
+      "messart": "leistungsgemessen_ueber_10kw",
+      "variante": "neues_verrechnungssystem",
+      "arbeitspreis_ct_kwh": 4.98,
+      "arbeitspreis_snap_winap_ct_kwh": 3.98,
+      "leistungspreis_ct_kw": 368.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.514,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "tirol-ne7-unterbrechbar-neu-2027-entwurf",
+      "netzbereich": "tirol",
+      "netzebene": 7,
+      "messart": "unterbrechbar",
+      "variante": "neues_verrechnungssystem",
+      "arbeitspreis_ct_kwh": 5.8,
+      "arbeitspreis_snap_winap_ct_kwh": 4.64,
+      "netzverlust_ct_kwh": 0.514,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "innsbruck-ne7-leistungsgemessen_bis_10kw-neu-2027-entwurf",
+      "netzbereich": "innsbruck",
+      "netzebene": 7,
+      "messart": "leistungsgemessen_bis_10kw",
+      "variante": "neues_verrechnungssystem",
+      "arbeitspreis_ct_kwh": 6.74,
+      "arbeitspreis_snap_winap_ct_kwh": 5.39,
+      "leistungspreis_ct_kw": 326.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.623,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "innsbruck-ne7-leistungsgemessen_ueber_10kw-neu-2027-entwurf",
+      "netzbereich": "innsbruck",
+      "netzebene": 7,
+      "messart": "leistungsgemessen_ueber_10kw",
+      "variante": "neues_verrechnungssystem",
+      "arbeitspreis_ct_kwh": 6.74,
+      "arbeitspreis_snap_winap_ct_kwh": 5.39,
+      "leistungspreis_ct_kw": 489.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.623,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "innsbruck-ne7-unterbrechbar-neu-2027-entwurf",
+      "netzbereich": "innsbruck",
+      "netzebene": 7,
+      "messart": "unterbrechbar",
+      "variante": "neues_verrechnungssystem",
+      "arbeitspreis_ct_kwh": 5.45,
+      "arbeitspreis_snap_winap_ct_kwh": 4.36,
+      "netzverlust_ct_kwh": 0.623,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "vorarlberg-ne7-leistungsgemessen_bis_10kw-neu-2027-entwurf",
+      "netzbereich": "vorarlberg",
+      "netzebene": 7,
+      "messart": "leistungsgemessen_bis_10kw",
+      "variante": "neues_verrechnungssystem",
+      "arbeitspreis_ct_kwh": 3.77,
+      "arbeitspreis_snap_winap_ct_kwh": 3.02,
+      "leistungspreis_ct_kw": 200.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.495,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "vorarlberg-ne7-leistungsgemessen_ueber_10kw-neu-2027-entwurf",
+      "netzbereich": "vorarlberg",
+      "netzebene": 7,
+      "messart": "leistungsgemessen_ueber_10kw",
+      "variante": "neues_verrechnungssystem",
+      "arbeitspreis_ct_kwh": 3.77,
+      "arbeitspreis_snap_winap_ct_kwh": 3.02,
+      "leistungspreis_ct_kw": 300.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.495,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "vorarlberg-ne7-unterbrechbar-neu-2027-entwurf",
+      "netzbereich": "vorarlberg",
+      "netzebene": 7,
+      "messart": "unterbrechbar",
+      "variante": "neues_verrechnungssystem",
+      "arbeitspreis_ct_kwh": 3.95,
+      "arbeitspreis_snap_winap_ct_kwh": 3.16,
+      "netzverlust_ct_kwh": 0.495,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "wien-ne7-leistungsgemessen_bis_10kw-neu-2027-entwurf",
+      "netzbereich": "wien",
+      "netzebene": 7,
+      "messart": "leistungsgemessen_bis_10kw",
+      "variante": "neues_verrechnungssystem",
+      "arbeitspreis_ct_kwh": 5.58,
+      "arbeitspreis_snap_winap_ct_kwh": 4.46,
+      "leistungspreis_ct_kw": 246.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.588,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "wien-ne7-leistungsgemessen_ueber_10kw-neu-2027-entwurf",
+      "netzbereich": "wien",
+      "netzebene": 7,
+      "messart": "leistungsgemessen_ueber_10kw",
+      "variante": "neues_verrechnungssystem",
+      "arbeitspreis_ct_kwh": 5.58,
+      "arbeitspreis_snap_winap_ct_kwh": 4.46,
+      "leistungspreis_ct_kw": 369.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.588,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "wien-ne7-unterbrechbar-neu-2027-entwurf",
+      "netzbereich": "wien",
+      "netzebene": 7,
+      "messart": "unterbrechbar",
+      "variante": "neues_verrechnungssystem",
+      "arbeitspreis_ct_kwh": 4.9,
+      "arbeitspreis_snap_winap_ct_kwh": 3.92,
+      "netzverlust_ct_kwh": 0.588,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "kleinwalsertal-ne7-leistungsgemessen_bis_10kw-neu-2027-entwurf",
+      "netzbereich": "kleinwalsertal",
+      "netzebene": 7,
+      "messart": "leistungsgemessen_bis_10kw",
+      "variante": "neues_verrechnungssystem",
+      "arbeitspreis_ct_kwh": 11.1,
+      "arbeitspreis_snap_winap_ct_kwh": 8.88,
+      "leistungspreis_ct_kw": 583.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.35,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "kleinwalsertal-ne7-leistungsgemessen_ueber_10kw-neu-2027-entwurf",
+      "netzbereich": "kleinwalsertal",
+      "netzebene": 7,
+      "messart": "leistungsgemessen_ueber_10kw",
+      "variante": "neues_verrechnungssystem",
+      "arbeitspreis_ct_kwh": 11.1,
+      "arbeitspreis_snap_winap_ct_kwh": 8.88,
+      "leistungspreis_ct_kw": 875.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.35,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "kleinwalsertal-ne7-unterbrechbar-neu-2027-entwurf",
+      "netzbereich": "kleinwalsertal",
+      "netzebene": 7,
+      "messart": "unterbrechbar",
+      "variante": "neues_verrechnungssystem",
+      "arbeitspreis_ct_kwh": 9.6,
+      "arbeitspreis_snap_winap_ct_kwh": 7.68,
+      "netzverlust_ct_kwh": 0.35,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      }
+    },
+    {
+      "id": "burgenland-ne7-leistungsgemessen-uebergang-2027-entwurf",
+      "netzbereich": "burgenland",
+      "netzebene": 7,
+      "messart": "leistungsgemessen",
+      "variante": "uebergang_bis_umstellung",
+      "arbeitspreis_ct_kwh": 5.83,
+      "arbeitspreis_snap_winap_ct_kwh": 4.66,
+      "leistungspreis_ct_kw": 638.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.0,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 2 (Übergang bis zum neuen Verrechnungssystem) und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      },
+      "anmerkung": "Gilt je Netzbereich bis zur Umstellung auf das neue Verrechnungssystem (Zeitpunkt im Entwurf offen, § 5 Abs. 2)."
+    },
+    {
+      "id": "burgenland-ne7-nicht_leistungsgemessen-uebergang-2027-entwurf",
+      "netzbereich": "burgenland",
+      "netzebene": 7,
+      "messart": "nicht_leistungsgemessen",
+      "variante": "uebergang_bis_umstellung",
+      "arbeitspreis_ct_kwh": 8.44,
+      "arbeitspreis_snap_winap_ct_kwh": 6.75,
+      "pauschale_eur_jahr": 82.8,
+      "netzverlust_ct_kwh": 0.0,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 2 (Übergang bis zum neuen Verrechnungssystem) und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      },
+      "anmerkung": "Gilt je Netzbereich bis zur Umstellung auf das neue Verrechnungssystem (Zeitpunkt im Entwurf offen, § 5 Abs. 2)."
+    },
+    {
+      "id": "burgenland-ne7-unterbrechbar-uebergang-2027-entwurf",
+      "netzbereich": "burgenland",
+      "netzebene": 7,
+      "messart": "unterbrechbar",
+      "variante": "uebergang_bis_umstellung",
+      "arbeitspreis_ct_kwh": 6.1,
+      "arbeitspreis_snap_winap_ct_kwh": 4.88,
+      "netzverlust_ct_kwh": 0.0,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 2 (Übergang bis zum neuen Verrechnungssystem) und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      },
+      "anmerkung": "Gilt je Netzbereich bis zur Umstellung auf das neue Verrechnungssystem (Zeitpunkt im Entwurf offen, § 5 Abs. 2)."
+    },
+    {
+      "id": "kaernten-ne7-leistungsgemessen-uebergang-2027-entwurf",
+      "netzbereich": "kaernten",
+      "netzebene": 7,
+      "messart": "leistungsgemessen",
+      "variante": "uebergang_bis_umstellung",
+      "arbeitspreis_ct_kwh": 5.97,
+      "arbeitspreis_snap_winap_ct_kwh": 4.78,
+      "leistungspreis_ct_kw": 992.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.652,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 2 (Übergang bis zum neuen Verrechnungssystem) und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      },
+      "anmerkung": "Gilt je Netzbereich bis zur Umstellung auf das neue Verrechnungssystem (Zeitpunkt im Entwurf offen, § 5 Abs. 2)."
+    },
+    {
+      "id": "kaernten-ne7-nicht_leistungsgemessen-uebergang-2027-entwurf",
+      "netzbereich": "kaernten",
+      "netzebene": 7,
+      "messart": "nicht_leistungsgemessen",
+      "variante": "uebergang_bis_umstellung",
+      "arbeitspreis_ct_kwh": 10.58,
+      "arbeitspreis_snap_winap_ct_kwh": 8.46,
+      "pauschale_eur_jahr": 82.8,
+      "netzverlust_ct_kwh": 0.652,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 2 (Übergang bis zum neuen Verrechnungssystem) und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      },
+      "anmerkung": "Gilt je Netzbereich bis zur Umstellung auf das neue Verrechnungssystem (Zeitpunkt im Entwurf offen, § 5 Abs. 2)."
+    },
+    {
+      "id": "kaernten-ne7-unterbrechbar-uebergang-2027-entwurf",
+      "netzbereich": "kaernten",
+      "netzebene": 7,
+      "messart": "unterbrechbar",
+      "variante": "uebergang_bis_umstellung",
+      "arbeitspreis_ct_kwh": 6.4,
+      "arbeitspreis_snap_winap_ct_kwh": 5.12,
+      "netzverlust_ct_kwh": 0.652,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 2 (Übergang bis zum neuen Verrechnungssystem) und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      },
+      "anmerkung": "Gilt je Netzbereich bis zur Umstellung auf das neue Verrechnungssystem (Zeitpunkt im Entwurf offen, § 5 Abs. 2)."
+    },
+    {
+      "id": "klagenfurt-ne7-leistungsgemessen-uebergang-2027-entwurf",
+      "netzbereich": "klagenfurt",
+      "netzebene": 7,
+      "messart": "leistungsgemessen",
+      "variante": "uebergang_bis_umstellung",
+      "arbeitspreis_ct_kwh": 4.05,
+      "arbeitspreis_snap_winap_ct_kwh": 3.24,
+      "leistungspreis_ct_kw": 737.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.627,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 2 (Übergang bis zum neuen Verrechnungssystem) und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      },
+      "anmerkung": "Gilt je Netzbereich bis zur Umstellung auf das neue Verrechnungssystem (Zeitpunkt im Entwurf offen, § 5 Abs. 2)."
+    },
+    {
+      "id": "klagenfurt-ne7-nicht_leistungsgemessen-uebergang-2027-entwurf",
+      "netzbereich": "klagenfurt",
+      "netzebene": 7,
+      "messart": "nicht_leistungsgemessen",
+      "variante": "uebergang_bis_umstellung",
+      "arbeitspreis_ct_kwh": 6.28,
+      "arbeitspreis_snap_winap_ct_kwh": 5.02,
+      "pauschale_eur_jahr": 82.8,
+      "netzverlust_ct_kwh": 0.627,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 2 (Übergang bis zum neuen Verrechnungssystem) und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      },
+      "anmerkung": "Gilt je Netzbereich bis zur Umstellung auf das neue Verrechnungssystem (Zeitpunkt im Entwurf offen, § 5 Abs. 2)."
+    },
+    {
+      "id": "klagenfurt-ne7-unterbrechbar-uebergang-2027-entwurf",
+      "netzbereich": "klagenfurt",
+      "netzebene": 7,
+      "messart": "unterbrechbar",
+      "variante": "uebergang_bis_umstellung",
+      "arbeitspreis_ct_kwh": 4.79,
+      "arbeitspreis_snap_winap_ct_kwh": 3.83,
+      "netzverlust_ct_kwh": 0.627,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 2 (Übergang bis zum neuen Verrechnungssystem) und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      },
+      "anmerkung": "Gilt je Netzbereich bis zur Umstellung auf das neue Verrechnungssystem (Zeitpunkt im Entwurf offen, § 5 Abs. 2)."
+    },
+    {
+      "id": "niederoesterreich-ne7-leistungsgemessen-uebergang-2027-entwurf",
+      "netzbereich": "niederoesterreich",
+      "netzebene": 7,
+      "messart": "leistungsgemessen",
+      "variante": "uebergang_bis_umstellung",
+      "arbeitspreis_ct_kwh": 5.99,
+      "arbeitspreis_snap_winap_ct_kwh": 4.79,
+      "leistungspreis_ct_kw": 420.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.265,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 2 (Übergang bis zum neuen Verrechnungssystem) und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      },
+      "anmerkung": "Gilt je Netzbereich bis zur Umstellung auf das neue Verrechnungssystem (Zeitpunkt im Entwurf offen, § 5 Abs. 2)."
+    },
+    {
+      "id": "niederoesterreich-ne7-nicht_leistungsgemessen-uebergang-2027-entwurf",
+      "netzbereich": "niederoesterreich",
+      "netzebene": 7,
+      "messart": "nicht_leistungsgemessen",
+      "variante": "uebergang_bis_umstellung",
+      "arbeitspreis_ct_kwh": 7.53,
+      "arbeitspreis_snap_winap_ct_kwh": 6.02,
+      "pauschale_eur_jahr": 82.8,
+      "netzverlust_ct_kwh": 0.265,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 2 (Übergang bis zum neuen Verrechnungssystem) und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      },
+      "anmerkung": "Gilt je Netzbereich bis zur Umstellung auf das neue Verrechnungssystem (Zeitpunkt im Entwurf offen, § 5 Abs. 2)."
+    },
+    {
+      "id": "niederoesterreich-ne7-unterbrechbar-uebergang-2027-entwurf",
+      "netzbereich": "niederoesterreich",
+      "netzebene": 7,
+      "messart": "unterbrechbar",
+      "variante": "uebergang_bis_umstellung",
+      "arbeitspreis_ct_kwh": 6.8,
+      "arbeitspreis_snap_winap_ct_kwh": 5.44,
+      "netzverlust_ct_kwh": 0.265,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 2 (Übergang bis zum neuen Verrechnungssystem) und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      },
+      "anmerkung": "Gilt je Netzbereich bis zur Umstellung auf das neue Verrechnungssystem (Zeitpunkt im Entwurf offen, § 5 Abs. 2)."
+    },
+    {
+      "id": "oberoesterreich-ne7-leistungsgemessen-uebergang-2027-entwurf",
+      "netzbereich": "oberoesterreich",
+      "netzebene": 7,
+      "messart": "leistungsgemessen",
+      "variante": "uebergang_bis_umstellung",
+      "arbeitspreis_ct_kwh": 4.77,
+      "arbeitspreis_snap_winap_ct_kwh": 3.82,
+      "leistungspreis_ct_kw": 447.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.559,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 2 (Übergang bis zum neuen Verrechnungssystem) und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      },
+      "anmerkung": "Gilt je Netzbereich bis zur Umstellung auf das neue Verrechnungssystem (Zeitpunkt im Entwurf offen, § 5 Abs. 2)."
+    },
+    {
+      "id": "oberoesterreich-ne7-nicht_leistungsgemessen-uebergang-2027-entwurf",
+      "netzbereich": "oberoesterreich",
+      "netzebene": 7,
+      "messart": "nicht_leistungsgemessen",
+      "variante": "uebergang_bis_umstellung",
+      "arbeitspreis_ct_kwh": 6.44,
+      "arbeitspreis_snap_winap_ct_kwh": 5.15,
+      "pauschale_eur_jahr": 82.8,
+      "netzverlust_ct_kwh": 0.559,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 2 (Übergang bis zum neuen Verrechnungssystem) und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      },
+      "anmerkung": "Gilt je Netzbereich bis zur Umstellung auf das neue Verrechnungssystem (Zeitpunkt im Entwurf offen, § 5 Abs. 2)."
+    },
+    {
+      "id": "oberoesterreich-ne7-unterbrechbar-uebergang-2027-entwurf",
+      "netzbereich": "oberoesterreich",
+      "netzebene": 7,
+      "messart": "unterbrechbar",
+      "variante": "uebergang_bis_umstellung",
+      "arbeitspreis_ct_kwh": 4.9,
+      "arbeitspreis_snap_winap_ct_kwh": 3.92,
+      "netzverlust_ct_kwh": 0.559,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 2 (Übergang bis zum neuen Verrechnungssystem) und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      },
+      "anmerkung": "Gilt je Netzbereich bis zur Umstellung auf das neue Verrechnungssystem (Zeitpunkt im Entwurf offen, § 5 Abs. 2)."
+    },
+    {
+      "id": "linz-ne7-leistungsgemessen-uebergang-2027-entwurf",
+      "netzbereich": "linz",
+      "netzebene": 7,
+      "messart": "leistungsgemessen",
+      "variante": "uebergang_bis_umstellung",
+      "arbeitspreis_ct_kwh": 3.46,
+      "arbeitspreis_snap_winap_ct_kwh": 2.77,
+      "leistungspreis_ct_kw": 575.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.314,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 2 (Übergang bis zum neuen Verrechnungssystem) und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      },
+      "anmerkung": "Gilt je Netzbereich bis zur Umstellung auf das neue Verrechnungssystem (Zeitpunkt im Entwurf offen, § 5 Abs. 2)."
+    },
+    {
+      "id": "linz-ne7-nicht_leistungsgemessen-uebergang-2027-entwurf",
+      "netzbereich": "linz",
+      "netzebene": 7,
+      "messart": "nicht_leistungsgemessen",
+      "variante": "uebergang_bis_umstellung",
+      "arbeitspreis_ct_kwh": 5.98,
+      "arbeitspreis_snap_winap_ct_kwh": 4.78,
+      "pauschale_eur_jahr": 82.8,
+      "netzverlust_ct_kwh": 0.314,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 2 (Übergang bis zum neuen Verrechnungssystem) und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      },
+      "anmerkung": "Gilt je Netzbereich bis zur Umstellung auf das neue Verrechnungssystem (Zeitpunkt im Entwurf offen, § 5 Abs. 2)."
+    },
+    {
+      "id": "linz-ne7-unterbrechbar-uebergang-2027-entwurf",
+      "netzbereich": "linz",
+      "netzebene": 7,
+      "messart": "unterbrechbar",
+      "variante": "uebergang_bis_umstellung",
+      "arbeitspreis_ct_kwh": 5.7,
+      "arbeitspreis_snap_winap_ct_kwh": 4.56,
+      "netzverlust_ct_kwh": 0.314,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 2 (Übergang bis zum neuen Verrechnungssystem) und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      },
+      "anmerkung": "Gilt je Netzbereich bis zur Umstellung auf das neue Verrechnungssystem (Zeitpunkt im Entwurf offen, § 5 Abs. 2)."
+    },
+    {
+      "id": "salzburg-ne7-leistungsgemessen-uebergang-2027-entwurf",
+      "netzbereich": "salzburg",
+      "netzebene": 7,
+      "messart": "leistungsgemessen",
+      "variante": "uebergang_bis_umstellung",
+      "arbeitspreis_ct_kwh": 3.82,
+      "arbeitspreis_snap_winap_ct_kwh": 3.06,
+      "leistungspreis_ct_kw": 584.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.494,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 2 (Übergang bis zum neuen Verrechnungssystem) und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      },
+      "anmerkung": "Gilt je Netzbereich bis zur Umstellung auf das neue Verrechnungssystem (Zeitpunkt im Entwurf offen, § 5 Abs. 2)."
+    },
+    {
+      "id": "salzburg-ne7-nicht_leistungsgemessen-uebergang-2027-entwurf",
+      "netzbereich": "salzburg",
+      "netzebene": 7,
+      "messart": "nicht_leistungsgemessen",
+      "variante": "uebergang_bis_umstellung",
+      "arbeitspreis_ct_kwh": 6.42,
+      "arbeitspreis_snap_winap_ct_kwh": 5.14,
+      "pauschale_eur_jahr": 82.8,
+      "netzverlust_ct_kwh": 0.494,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 2 (Übergang bis zum neuen Verrechnungssystem) und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      },
+      "anmerkung": "Gilt je Netzbereich bis zur Umstellung auf das neue Verrechnungssystem (Zeitpunkt im Entwurf offen, § 5 Abs. 2)."
+    },
+    {
+      "id": "salzburg-ne7-unterbrechbar-uebergang-2027-entwurf",
+      "netzbereich": "salzburg",
+      "netzebene": 7,
+      "messart": "unterbrechbar",
+      "variante": "uebergang_bis_umstellung",
+      "arbeitspreis_ct_kwh": 4.5,
+      "arbeitspreis_snap_winap_ct_kwh": 3.6,
+      "netzverlust_ct_kwh": 0.494,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 2 (Übergang bis zum neuen Verrechnungssystem) und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      },
+      "anmerkung": "Gilt je Netzbereich bis zur Umstellung auf das neue Verrechnungssystem (Zeitpunkt im Entwurf offen, § 5 Abs. 2)."
+    },
+    {
+      "id": "steiermark-ne7-leistungsgemessen-uebergang-2027-entwurf",
+      "netzbereich": "steiermark",
+      "netzebene": 7,
+      "messart": "leistungsgemessen",
+      "variante": "uebergang_bis_umstellung",
+      "arbeitspreis_ct_kwh": 6.47,
+      "arbeitspreis_snap_winap_ct_kwh": 5.18,
+      "leistungspreis_ct_kw": 547.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.336,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 2 (Übergang bis zum neuen Verrechnungssystem) und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      },
+      "anmerkung": "Gilt je Netzbereich bis zur Umstellung auf das neue Verrechnungssystem (Zeitpunkt im Entwurf offen, § 5 Abs. 2)."
+    },
+    {
+      "id": "steiermark-ne7-nicht_leistungsgemessen-uebergang-2027-entwurf",
+      "netzbereich": "steiermark",
+      "netzebene": 7,
+      "messart": "nicht_leistungsgemessen",
+      "variante": "uebergang_bis_umstellung",
+      "arbeitspreis_ct_kwh": 8.31,
+      "arbeitspreis_snap_winap_ct_kwh": 6.65,
+      "pauschale_eur_jahr": 82.8,
+      "netzverlust_ct_kwh": 0.336,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 2 (Übergang bis zum neuen Verrechnungssystem) und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      },
+      "anmerkung": "Gilt je Netzbereich bis zur Umstellung auf das neue Verrechnungssystem (Zeitpunkt im Entwurf offen, § 5 Abs. 2)."
+    },
+    {
+      "id": "steiermark-ne7-unterbrechbar-uebergang-2027-entwurf",
+      "netzbereich": "steiermark",
+      "netzebene": 7,
+      "messart": "unterbrechbar",
+      "variante": "uebergang_bis_umstellung",
+      "arbeitspreis_ct_kwh": 6.42,
+      "arbeitspreis_snap_winap_ct_kwh": 5.14,
+      "netzverlust_ct_kwh": 0.336,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 2 (Übergang bis zum neuen Verrechnungssystem) und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      },
+      "anmerkung": "Gilt je Netzbereich bis zur Umstellung auf das neue Verrechnungssystem (Zeitpunkt im Entwurf offen, § 5 Abs. 2)."
+    },
+    {
+      "id": "graz-ne7-leistungsgemessen-uebergang-2027-entwurf",
+      "netzbereich": "graz",
+      "netzebene": 7,
+      "messart": "leistungsgemessen",
+      "variante": "uebergang_bis_umstellung",
+      "arbeitspreis_ct_kwh": 4.39,
+      "arbeitspreis_snap_winap_ct_kwh": 3.51,
+      "leistungspreis_ct_kw": 405.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.707,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 2 (Übergang bis zum neuen Verrechnungssystem) und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      },
+      "anmerkung": "Gilt je Netzbereich bis zur Umstellung auf das neue Verrechnungssystem (Zeitpunkt im Entwurf offen, § 5 Abs. 2)."
+    },
+    {
+      "id": "graz-ne7-nicht_leistungsgemessen-uebergang-2027-entwurf",
+      "netzbereich": "graz",
+      "netzebene": 7,
+      "messart": "nicht_leistungsgemessen",
+      "variante": "uebergang_bis_umstellung",
+      "arbeitspreis_ct_kwh": 5.4,
+      "arbeitspreis_snap_winap_ct_kwh": 4.32,
+      "pauschale_eur_jahr": 82.8,
+      "netzverlust_ct_kwh": 0.707,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 2 (Übergang bis zum neuen Verrechnungssystem) und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      },
+      "anmerkung": "Gilt je Netzbereich bis zur Umstellung auf das neue Verrechnungssystem (Zeitpunkt im Entwurf offen, § 5 Abs. 2)."
+    },
+    {
+      "id": "graz-ne7-unterbrechbar-uebergang-2027-entwurf",
+      "netzbereich": "graz",
+      "netzebene": 7,
+      "messart": "unterbrechbar",
+      "variante": "uebergang_bis_umstellung",
+      "arbeitspreis_ct_kwh": 4.11,
+      "arbeitspreis_snap_winap_ct_kwh": 3.29,
+      "netzverlust_ct_kwh": 0.707,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 2 (Übergang bis zum neuen Verrechnungssystem) und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      },
+      "anmerkung": "Gilt je Netzbereich bis zur Umstellung auf das neue Verrechnungssystem (Zeitpunkt im Entwurf offen, § 5 Abs. 2)."
+    },
+    {
+      "id": "tirol-ne7-leistungsgemessen-uebergang-2027-entwurf",
+      "netzbereich": "tirol",
+      "netzebene": 7,
+      "messart": "leistungsgemessen",
+      "variante": "uebergang_bis_umstellung",
+      "arbeitspreis_ct_kwh": 3.61,
+      "arbeitspreis_snap_winap_ct_kwh": 2.89,
+      "leistungspreis_ct_kw": 582.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.514,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 2 (Übergang bis zum neuen Verrechnungssystem) und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      },
+      "anmerkung": "Gilt je Netzbereich bis zur Umstellung auf das neue Verrechnungssystem (Zeitpunkt im Entwurf offen, § 5 Abs. 2)."
+    },
+    {
+      "id": "tirol-ne7-nicht_leistungsgemessen-uebergang-2027-entwurf",
+      "netzbereich": "tirol",
+      "netzebene": 7,
+      "messart": "nicht_leistungsgemessen",
+      "variante": "uebergang_bis_umstellung",
+      "arbeitspreis_ct_kwh": 6.68,
+      "arbeitspreis_snap_winap_ct_kwh": 5.34,
+      "pauschale_eur_jahr": 82.8,
+      "netzverlust_ct_kwh": 0.514,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 2 (Übergang bis zum neuen Verrechnungssystem) und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      },
+      "anmerkung": "Gilt je Netzbereich bis zur Umstellung auf das neue Verrechnungssystem (Zeitpunkt im Entwurf offen, § 5 Abs. 2)."
+    },
+    {
+      "id": "tirol-ne7-unterbrechbar-uebergang-2027-entwurf",
+      "netzbereich": "tirol",
+      "netzebene": 7,
+      "messart": "unterbrechbar",
+      "variante": "uebergang_bis_umstellung",
+      "arbeitspreis_ct_kwh": 5.8,
+      "arbeitspreis_snap_winap_ct_kwh": 4.64,
+      "netzverlust_ct_kwh": 0.514,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 2 (Übergang bis zum neuen Verrechnungssystem) und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      },
+      "anmerkung": "Gilt je Netzbereich bis zur Umstellung auf das neue Verrechnungssystem (Zeitpunkt im Entwurf offen, § 5 Abs. 2)."
+    },
+    {
+      "id": "innsbruck-ne7-leistungsgemessen-uebergang-2027-entwurf",
+      "netzbereich": "innsbruck",
+      "netzebene": 7,
+      "messart": "leistungsgemessen",
+      "variante": "uebergang_bis_umstellung",
+      "arbeitspreis_ct_kwh": 5.92,
+      "arbeitspreis_snap_winap_ct_kwh": 4.74,
+      "leistungspreis_ct_kw": 726.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.623,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 2 (Übergang bis zum neuen Verrechnungssystem) und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      },
+      "anmerkung": "Gilt je Netzbereich bis zur Umstellung auf das neue Verrechnungssystem (Zeitpunkt im Entwurf offen, § 5 Abs. 2)."
+    },
+    {
+      "id": "innsbruck-ne7-nicht_leistungsgemessen-uebergang-2027-entwurf",
+      "netzbereich": "innsbruck",
+      "netzebene": 7,
+      "messart": "nicht_leistungsgemessen",
+      "variante": "uebergang_bis_umstellung",
+      "arbeitspreis_ct_kwh": 8.32,
+      "arbeitspreis_snap_winap_ct_kwh": 6.66,
+      "pauschale_eur_jahr": 82.8,
+      "netzverlust_ct_kwh": 0.623,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 2 (Übergang bis zum neuen Verrechnungssystem) und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      },
+      "anmerkung": "Gilt je Netzbereich bis zur Umstellung auf das neue Verrechnungssystem (Zeitpunkt im Entwurf offen, § 5 Abs. 2)."
+    },
+    {
+      "id": "innsbruck-ne7-unterbrechbar-uebergang-2027-entwurf",
+      "netzbereich": "innsbruck",
+      "netzebene": 7,
+      "messart": "unterbrechbar",
+      "variante": "uebergang_bis_umstellung",
+      "arbeitspreis_ct_kwh": 5.45,
+      "arbeitspreis_snap_winap_ct_kwh": 4.36,
+      "netzverlust_ct_kwh": 0.623,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 2 (Übergang bis zum neuen Verrechnungssystem) und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      },
+      "anmerkung": "Gilt je Netzbereich bis zur Umstellung auf das neue Verrechnungssystem (Zeitpunkt im Entwurf offen, § 5 Abs. 2)."
+    },
+    {
+      "id": "vorarlberg-ne7-leistungsgemessen-uebergang-2027-entwurf",
+      "netzbereich": "vorarlberg",
+      "netzebene": 7,
+      "messart": "leistungsgemessen",
+      "variante": "uebergang_bis_umstellung",
+      "arbeitspreis_ct_kwh": 2.57,
+      "arbeitspreis_snap_winap_ct_kwh": 2.06,
+      "leistungspreis_ct_kw": 481.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.495,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 2 (Übergang bis zum neuen Verrechnungssystem) und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      },
+      "anmerkung": "Gilt je Netzbereich bis zur Umstellung auf das neue Verrechnungssystem (Zeitpunkt im Entwurf offen, § 5 Abs. 2)."
+    },
+    {
+      "id": "vorarlberg-ne7-nicht_leistungsgemessen-uebergang-2027-entwurf",
+      "netzbereich": "vorarlberg",
+      "netzebene": 7,
+      "messart": "nicht_leistungsgemessen",
+      "variante": "uebergang_bis_umstellung",
+      "arbeitspreis_ct_kwh": 4.2,
+      "arbeitspreis_snap_winap_ct_kwh": 3.36,
+      "pauschale_eur_jahr": 82.8,
+      "netzverlust_ct_kwh": 0.495,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 2 (Übergang bis zum neuen Verrechnungssystem) und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      },
+      "anmerkung": "Gilt je Netzbereich bis zur Umstellung auf das neue Verrechnungssystem (Zeitpunkt im Entwurf offen, § 5 Abs. 2)."
+    },
+    {
+      "id": "vorarlberg-ne7-unterbrechbar-uebergang-2027-entwurf",
+      "netzbereich": "vorarlberg",
+      "netzebene": 7,
+      "messart": "unterbrechbar",
+      "variante": "uebergang_bis_umstellung",
+      "arbeitspreis_ct_kwh": 3.95,
+      "arbeitspreis_snap_winap_ct_kwh": 3.16,
+      "netzverlust_ct_kwh": 0.495,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 2 (Übergang bis zum neuen Verrechnungssystem) und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      },
+      "anmerkung": "Gilt je Netzbereich bis zur Umstellung auf das neue Verrechnungssystem (Zeitpunkt im Entwurf offen, § 5 Abs. 2)."
+    },
+    {
+      "id": "wien-ne7-leistungsgemessen-uebergang-2027-entwurf",
+      "netzbereich": "wien",
+      "netzebene": 7,
+      "messart": "leistungsgemessen",
+      "variante": "uebergang_bis_umstellung",
+      "arbeitspreis_ct_kwh": 4.04,
+      "arbeitspreis_snap_winap_ct_kwh": 3.23,
+      "leistungspreis_ct_kw": 663.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.588,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 2 (Übergang bis zum neuen Verrechnungssystem) und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      },
+      "anmerkung": "Gilt je Netzbereich bis zur Umstellung auf das neue Verrechnungssystem (Zeitpunkt im Entwurf offen, § 5 Abs. 2)."
+    },
+    {
+      "id": "wien-ne7-nicht_leistungsgemessen-uebergang-2027-entwurf",
+      "netzbereich": "wien",
+      "netzebene": 7,
+      "messart": "nicht_leistungsgemessen",
+      "variante": "uebergang_bis_umstellung",
+      "arbeitspreis_ct_kwh": 6.61,
+      "arbeitspreis_snap_winap_ct_kwh": 5.29,
+      "pauschale_eur_jahr": 82.8,
+      "netzverlust_ct_kwh": 0.588,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 2 (Übergang bis zum neuen Verrechnungssystem) und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      },
+      "anmerkung": "Gilt je Netzbereich bis zur Umstellung auf das neue Verrechnungssystem (Zeitpunkt im Entwurf offen, § 5 Abs. 2)."
+    },
+    {
+      "id": "wien-ne7-unterbrechbar-uebergang-2027-entwurf",
+      "netzbereich": "wien",
+      "netzebene": 7,
+      "messart": "unterbrechbar",
+      "variante": "uebergang_bis_umstellung",
+      "arbeitspreis_ct_kwh": 4.9,
+      "arbeitspreis_snap_winap_ct_kwh": 3.92,
+      "netzverlust_ct_kwh": 0.588,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 2 (Übergang bis zum neuen Verrechnungssystem) und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      },
+      "anmerkung": "Gilt je Netzbereich bis zur Umstellung auf das neue Verrechnungssystem (Zeitpunkt im Entwurf offen, § 5 Abs. 2)."
+    },
+    {
+      "id": "kleinwalsertal-ne7-leistungsgemessen-uebergang-2027-entwurf",
+      "netzbereich": "kleinwalsertal",
+      "netzebene": 7,
+      "messart": "leistungsgemessen",
+      "variante": "uebergang_bis_umstellung",
+      "arbeitspreis_ct_kwh": 10.72,
+      "arbeitspreis_snap_winap_ct_kwh": 8.58,
+      "leistungspreis_ct_kw": 1431.0,
+      "leistungspreis_zeitraum": "monat",
+      "netzverlust_ct_kwh": 0.35,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 2 (Übergang bis zum neuen Verrechnungssystem) und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      },
+      "anmerkung": "Gilt je Netzbereich bis zur Umstellung auf das neue Verrechnungssystem (Zeitpunkt im Entwurf offen, § 5 Abs. 2)."
+    },
+    {
+      "id": "kleinwalsertal-ne7-nicht_leistungsgemessen-uebergang-2027-entwurf",
+      "netzbereich": "kleinwalsertal",
+      "netzebene": 7,
+      "messart": "nicht_leistungsgemessen",
+      "variante": "uebergang_bis_umstellung",
+      "arbeitspreis_ct_kwh": 16.67,
+      "arbeitspreis_snap_winap_ct_kwh": 13.34,
+      "pauschale_eur_jahr": 82.8,
+      "netzverlust_ct_kwh": 0.35,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 2 (Übergang bis zum neuen Verrechnungssystem) und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      },
+      "anmerkung": "Gilt je Netzbereich bis zur Umstellung auf das neue Verrechnungssystem (Zeitpunkt im Entwurf offen, § 5 Abs. 2)."
+    },
+    {
+      "id": "kleinwalsertal-ne7-unterbrechbar-uebergang-2027-entwurf",
+      "netzbereich": "kleinwalsertal",
+      "netzebene": 7,
+      "messart": "unterbrechbar",
+      "variante": "uebergang_bis_umstellung",
+      "arbeitspreis_ct_kwh": 9.6,
+      "arbeitspreis_snap_winap_ct_kwh": 7.68,
+      "netzverlust_ct_kwh": 0.35,
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 5 Abs. 2 (Übergang bis zum neuen Verrechnungssystem) und § 11 lit. b (Netzverlust)",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      },
+      "anmerkung": "Gilt je Netzbereich bis zur Umstellung auf das neue Verrechnungssystem (Zeitpunkt im Entwurf offen, § 5 Abs. 2)."
+    }
+  ]
 }

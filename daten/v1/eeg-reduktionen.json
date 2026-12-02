@@ -1,5 +1,165 @@
 {
   "schema": "netzentgelte-at/eeg-reduktionen/v1",
   "beschreibung": "Abschläge auf das Netznutzungsentgelt für Energiegemeinschaften (Anteil der aus der Gemeinschaft bezogenen Energie).",
-  "eintraege": []
+  "eintraege": [
+    {
+      "id": "lokal-ne67-2026-in_kraft",
+      "gemeinschaft": "lokal",
+      "netzebenen": [
+        6,
+        7
+      ],
+      "reduktion_pct": 57,
+      "gilt_fuer": [
+        "netznutzung_arbeitspreis"
+      ],
+      "gueltig_ab": "2026-04-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idgF, § 5 in der Fassung ab 01.04.2026",
+        "fundstelle": "§ 5 Abs. 1a Z 1",
+        "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273644/NOR40273644.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idgF"
+      },
+      "anmerkung": "Reduzierter Arbeitspreis in ct/kWh, kaufmännisch auf zwei Kommastellen gerundet. Leistungspreis und Netzverlust werden nicht reduziert. Fassung des § 5 SNE-V 2018 in Kraft seit 01.04.2026; ältere Fassungen sind noch nicht erfasst."
+    },
+    {
+      "id": "regional-ne67-2026-in_kraft",
+      "gemeinschaft": "regional",
+      "netzebenen": [
+        6,
+        7
+      ],
+      "reduktion_pct": 28,
+      "gilt_fuer": [
+        "netznutzung_arbeitspreis"
+      ],
+      "gueltig_ab": "2026-04-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idgF, § 5 in der Fassung ab 01.04.2026",
+        "fundstelle": "§ 5 Abs. 1a Z 2 lit. a",
+        "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273644/NOR40273644.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idgF"
+      },
+      "anmerkung": "Reduzierter Arbeitspreis in ct/kWh, kaufmännisch auf zwei Kommastellen gerundet. Leistungspreis und Netzverlust werden nicht reduziert. Fassung des § 5 SNE-V 2018 in Kraft seit 01.04.2026; ältere Fassungen sind noch nicht erfasst."
+    },
+    {
+      "id": "regional-ne45-2026-in_kraft",
+      "gemeinschaft": "regional",
+      "netzebenen": [
+        4,
+        5
+      ],
+      "reduktion_pct": 64,
+      "gilt_fuer": [
+        "netznutzung_arbeitspreis"
+      ],
+      "gueltig_ab": "2026-04-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idgF, § 5 in der Fassung ab 01.04.2026",
+        "fundstelle": "§ 5 Abs. 1a Z 2 lit. b",
+        "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273644/NOR40273644.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idgF"
+      },
+      "anmerkung": "Reduzierter Arbeitspreis in ct/kWh, kaufmännisch auf zwei Kommastellen gerundet. Leistungspreis und Netzverlust werden nicht reduziert. Fassung des § 5 SNE-V 2018 in Kraft seit 01.04.2026; ältere Fassungen sind noch nicht erfasst."
+    },
+    {
+      "id": "lokal-ne67-2027-entwurf",
+      "gemeinschaft": "lokal",
+      "netzebenen": [
+        6,
+        7
+      ],
+      "reduktion_pct": 49,
+      "gilt_fuer": [
+        "netznutzung_arbeitspreis"
+      ],
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 9 Z 1",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      },
+      "anmerkung": "Reduzierter Arbeitspreis in ct/kWh, kaufmännisch auf zwei Kommastellen gerundet. Leistungspreis und Netzverlust werden nicht reduziert."
+    },
+    {
+      "id": "regional-ne67-2027-entwurf",
+      "gemeinschaft": "regional",
+      "netzebenen": [
+        6,
+        7
+      ],
+      "reduktion_pct": 22,
+      "gilt_fuer": [
+        "netznutzung_arbeitspreis"
+      ],
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 9 Z 2 lit. a",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      },
+      "anmerkung": "Reduzierter Arbeitspreis in ct/kWh, kaufmännisch auf zwei Kommastellen gerundet. Leistungspreis und Netzverlust werden nicht reduziert."
+    },
+    {
+      "id": "regional-ne45-2027-entwurf",
+      "gemeinschaft": "regional",
+      "netzebenen": [
+        4,
+        5
+      ],
+      "reduktion_pct": 58,
+      "gilt_fuer": [
+        "netznutzung_arbeitspreis"
+      ],
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 9 Z 2 lit. b",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      },
+      "anmerkung": "Reduzierter Arbeitspreis in ct/kWh, kaufmännisch auf zwei Kommastellen gerundet. Leistungspreis und Netzverlust werden nicht reduziert."
+    },
+    {
+      "id": "standort-ne17-2027-entwurf",
+      "gemeinschaft": "standort",
+      "netzebenen": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "reduktion_pct": 100,
+      "gilt_fuer": [
+        "netznutzung_arbeitspreis"
+      ],
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "entwurf",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027 (Begutachtungsentwurf der Regulierungskommission der E-Control)",
+        "fundstelle": "§ 9 Z 3",
+        "url": "https://www.e-control.at/documents/d/guest/snt-v-2027-begutachtungsentwurf-pdf",
+        "bgbl": null
+      },
+      "anmerkung": "Reduzierter Arbeitspreis in ct/kWh, kaufmännisch auf zwei Kommastellen gerundet. Leistungspreis und Netzverlust werden nicht reduziert."
+    }
+  ]
 }
