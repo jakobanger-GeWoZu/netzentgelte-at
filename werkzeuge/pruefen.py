@@ -33,7 +33,8 @@ WERTE = {
     "netzverlust_ct_kwh": (0, 5),
 }
 GEMEINSCHAFTEN = {"lokal", "regional", "standort", "beg"}
-ABGABEN = {"elektrizitaetsabgabe", "foerderbeitrag_arbeit", "foerderbeitrag_leistung", "foerderpauschale"}
+ABGABEN = {"elektrizitaetsabgabe", "foerderbeitrag_arbeit", "foerderbeitrag_leistung", "foerderbeitrag_netzverlust",
+           "foerderpauschale"}
 
 fehler: list[str] = []
 
@@ -158,9 +159,12 @@ def pruefe_abgaben(es):
             f(ort, f"art muss {sorted(ABGABEN)} sein")
         if not isinstance(e.get("wert"), (int, float)) or e.get("wert") < 0:
             f(ort, "wert fehlt oder ist negativ")
+        if e.get("messart") is not None and e.get("messart") not in MESSARTEN:
+            f(ort, f"messart muss {sorted(MESSARTEN)} sein")
         if not e.get("einheit"):
             f(ort, "einheit fehlt (z. B. ct_kwh, eur_jahr)")
-    ueberschneidungen("abgaben.json", es, lambda e: [(e.get("art"), e.get("netzebene"), e.get("status"))])
+    ueberschneidungen("abgaben.json", es, lambda e: [(e.get("art"), e.get("netzebene"), e.get("messart", ""),
+                                                     e.get("variante", ""), e.get("status"))])
 
 
 def diff_markdown(basis):

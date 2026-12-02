@@ -3,26 +3,26 @@
   "beschreibung": "Abschläge auf das Netznutzungsentgelt für Energiegemeinschaften (Anteil der aus der Gemeinschaft bezogenen Energie).",
   "eintraege": [
     {
-      "id": "lokal-ne67-2026-in_kraft",
-      "gemeinschaft": "lokal",
+      "id": "regional-ne45-2026-in_kraft",
+      "gemeinschaft": "regional",
       "netzebenen": [
-        6,
-        7
+        4,
+        5
       ],
-      "reduktion_pct": 57,
+      "reduktion_pct": 64,
       "gilt_fuer": [
         "netznutzung_arbeitspreis"
       ],
-      "gueltig_ab": "2026-04-01",
+      "gueltig_ab": "2026-01-01",
       "gueltig_bis": null,
       "status": "in_kraft",
       "quelle": {
-        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idgF, § 5 in der Fassung ab 01.04.2026",
-        "fundstelle": "§ 5 Abs. 1a Z 1",
-        "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273644/NOR40273644.html",
-        "bgbl": "BGBl. II Nr. 398/2017 idgF"
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1a Z 2 lit. b",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
       },
-      "anmerkung": "Reduzierter Arbeitspreis in ct/kWh, kaufmännisch auf zwei Kommastellen gerundet. Leistungspreis und Netzverlust werden nicht reduziert. Fassung des § 5 SNE-V 2018 in Kraft seit 01.04.2026; ältere Fassungen sind noch nicht erfasst."
+      "anmerkung": "Reduzierter Arbeitspreis in ct/kWh, kaufmännisch auf zwei Kommastellen gerundet. Leistungspreis und Netzverlust werden nicht reduziert. Gilt für den Verbrauch, der durch zugeordnete Erzeugung der Gemeinschaft gedeckt ist."
     },
     {
       "id": "regional-ne67-2026-in_kraft",
@@ -35,38 +35,38 @@
       "gilt_fuer": [
         "netznutzung_arbeitspreis"
       ],
-      "gueltig_ab": "2026-04-01",
+      "gueltig_ab": "2026-01-01",
       "gueltig_bis": null,
       "status": "in_kraft",
       "quelle": {
-        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idgF, § 5 in der Fassung ab 01.04.2026",
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
         "fundstelle": "§ 5 Abs. 1a Z 2 lit. a",
-        "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273644/NOR40273644.html",
-        "bgbl": "BGBl. II Nr. 398/2017 idgF"
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
       },
-      "anmerkung": "Reduzierter Arbeitspreis in ct/kWh, kaufmännisch auf zwei Kommastellen gerundet. Leistungspreis und Netzverlust werden nicht reduziert. Fassung des § 5 SNE-V 2018 in Kraft seit 01.04.2026; ältere Fassungen sind noch nicht erfasst."
+      "anmerkung": "Reduzierter Arbeitspreis in ct/kWh, kaufmännisch auf zwei Kommastellen gerundet. Leistungspreis und Netzverlust werden nicht reduziert. Gilt für den Verbrauch, der durch zugeordnete Erzeugung der Gemeinschaft gedeckt ist."
     },
     {
-      "id": "regional-ne45-2026-in_kraft",
-      "gemeinschaft": "regional",
+      "id": "lokal-ne67-2026-in_kraft",
+      "gemeinschaft": "lokal",
       "netzebenen": [
-        4,
-        5
+        6,
+        7
       ],
-      "reduktion_pct": 64,
+      "reduktion_pct": 57,
       "gilt_fuer": [
         "netznutzung_arbeitspreis"
       ],
-      "gueltig_ab": "2026-04-01",
+      "gueltig_ab": "2026-01-01",
       "gueltig_bis": null,
       "status": "in_kraft",
       "quelle": {
-        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idgF, § 5 in der Fassung ab 01.04.2026",
-        "fundstelle": "§ 5 Abs. 1a Z 2 lit. b",
-        "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273644/NOR40273644.html",
-        "bgbl": "BGBl. II Nr. 398/2017 idgF"
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1a Z 1",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
       },
-      "anmerkung": "Reduzierter Arbeitspreis in ct/kWh, kaufmännisch auf zwei Kommastellen gerundet. Leistungspreis und Netzverlust werden nicht reduziert. Fassung des § 5 SNE-V 2018 in Kraft seit 01.04.2026; ältere Fassungen sind noch nicht erfasst."
+      "anmerkung": "Reduzierter Arbeitspreis in ct/kWh, kaufmännisch auf zwei Kommastellen gerundet. Leistungspreis und Netzverlust werden nicht reduziert. Gilt für den Verbrauch, der durch zugeordnete Erzeugung der Gemeinschaft gedeckt ist."
     },
     {
       "id": "lokal-ne67-2027-entwurf",

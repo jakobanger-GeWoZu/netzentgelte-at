@@ -2804,6 +2804,1951 @@
         "bgbl": null
       },
       "anmerkung": "Gilt je Netzbereich bis zur Umstellung auf das neue Verrechnungssystem (Zeitpunkt im Entwurf offen, § 5 Abs. 2)."
+    },
+    {
+      "id": "burgenland-ne3-leistungsgemessen-2026-in_kraft",
+      "netzbereich": "burgenland",
+      "netzebene": 3,
+      "messart": "leistungsgemessen",
+      "leistungspreis_ct_kw": 4284.0,
+      "leistungspreis_zeitraum": "jahr",
+      "arbeitspreis_ct_kwh": 0.84,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 2 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.0
+    },
+    {
+      "id": "kaernten-ne3-leistungsgemessen-2026-in_kraft",
+      "netzbereich": "kaernten",
+      "netzebene": 3,
+      "messart": "leistungsgemessen",
+      "leistungspreis_ct_kw": 5484.0,
+      "leistungspreis_zeitraum": "jahr",
+      "arbeitspreis_ct_kwh": 0.9,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 2 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.125
+    },
+    {
+      "id": "niederoesterreich-ne3-leistungsgemessen-2026-in_kraft",
+      "netzbereich": "niederoesterreich",
+      "netzebene": 3,
+      "messart": "leistungsgemessen",
+      "leistungspreis_ct_kw": 4848.0,
+      "leistungspreis_zeitraum": "jahr",
+      "arbeitspreis_ct_kwh": 0.76,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 2 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.126
+    },
+    {
+      "id": "oberoesterreich-ne3-leistungsgemessen-2026-in_kraft",
+      "netzbereich": "oberoesterreich",
+      "netzebene": 3,
+      "messart": "leistungsgemessen",
+      "leistungspreis_ct_kw": 2412.0,
+      "leistungspreis_zeitraum": "jahr",
+      "arbeitspreis_ct_kwh": 0.46,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 2 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.096
+    },
+    {
+      "id": "salzburg-ne3-leistungsgemessen-2026-in_kraft",
+      "netzbereich": "salzburg",
+      "netzebene": 3,
+      "messart": "leistungsgemessen",
+      "leistungspreis_ct_kw": 4332.0,
+      "leistungspreis_zeitraum": "jahr",
+      "arbeitspreis_ct_kwh": 0.62,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 2 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.146
+    },
+    {
+      "id": "steiermark-ne3-leistungsgemessen-2026-in_kraft",
+      "netzbereich": "steiermark",
+      "netzebene": 3,
+      "messart": "leistungsgemessen",
+      "leistungspreis_ct_kw": 3564.0,
+      "leistungspreis_zeitraum": "jahr",
+      "arbeitspreis_ct_kwh": 0.65,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 2 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.11
+    },
+    {
+      "id": "tirol-ne3-leistungsgemessen-2026-in_kraft",
+      "netzbereich": "tirol",
+      "netzebene": 3,
+      "messart": "leistungsgemessen",
+      "leistungspreis_ct_kw": 4488.0,
+      "leistungspreis_zeitraum": "jahr",
+      "arbeitspreis_ct_kwh": 0.73,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 2 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.06
+    },
+    {
+      "id": "vorarlberg-ne3-leistungsgemessen-2026-in_kraft",
+      "netzbereich": "vorarlberg",
+      "netzebene": 3,
+      "messart": "leistungsgemessen",
+      "leistungspreis_ct_kw": 2028.0,
+      "leistungspreis_zeitraum": "jahr",
+      "arbeitspreis_ct_kwh": 0.5,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 2 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.063
+    },
+    {
+      "id": "wien-ne3-leistungsgemessen-2026-in_kraft",
+      "netzbereich": "wien",
+      "netzebene": 3,
+      "messart": "leistungsgemessen",
+      "leistungspreis_ct_kw": 3852.0,
+      "leistungspreis_zeitraum": "jahr",
+      "arbeitspreis_ct_kwh": 0.49,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 2 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.109
+    },
+    {
+      "id": "burgenland-ne4-leistungsgemessen-2026-in_kraft",
+      "netzbereich": "burgenland",
+      "netzebene": 4,
+      "messart": "leistungsgemessen",
+      "leistungspreis_ct_kw": 7404.0,
+      "leistungspreis_zeitraum": "jahr",
+      "arbeitspreis_ct_kwh": 1.75,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 3 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.0
+    },
+    {
+      "id": "kaernten-ne4-leistungsgemessen-2026-in_kraft",
+      "netzbereich": "kaernten",
+      "netzebene": 4,
+      "messart": "leistungsgemessen",
+      "leistungspreis_ct_kw": 6420.0,
+      "leistungspreis_zeitraum": "jahr",
+      "arbeitspreis_ct_kwh": 0.97,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 3 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.14
+    },
+    {
+      "id": "klagenfurt-ne4-leistungsgemessen-2026-in_kraft",
+      "netzbereich": "klagenfurt",
+      "netzebene": 4,
+      "messart": "leistungsgemessen",
+      "leistungspreis_ct_kw": 4704.0,
+      "leistungspreis_zeitraum": "jahr",
+      "arbeitspreis_ct_kwh": 1.33,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 3 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.17
+    },
+    {
+      "id": "niederoesterreich-ne4-leistungsgemessen-2026-in_kraft",
+      "netzbereich": "niederoesterreich",
+      "netzebene": 4,
+      "messart": "leistungsgemessen",
+      "leistungspreis_ct_kw": 5916.0,
+      "leistungspreis_zeitraum": "jahr",
+      "arbeitspreis_ct_kwh": 1.07,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 3 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.148
+    },
+    {
+      "id": "oberoesterreich-ne4-leistungsgemessen-2026-in_kraft",
+      "netzbereich": "oberoesterreich",
+      "netzebene": 4,
+      "messart": "leistungsgemessen",
+      "leistungspreis_ct_kw": 3732.0,
+      "leistungspreis_zeitraum": "jahr",
+      "arbeitspreis_ct_kwh": 0.95,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 3 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.118
+    },
+    {
+      "id": "linz-ne4-leistungsgemessen-2026-in_kraft",
+      "netzbereich": "linz",
+      "netzebene": 4,
+      "messart": "leistungsgemessen",
+      "leistungspreis_ct_kw": 4536.0,
+      "leistungspreis_zeitraum": "jahr",
+      "arbeitspreis_ct_kwh": 1.02,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 3 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.066
+    },
+    {
+      "id": "salzburg-ne4-leistungsgemessen-2026-in_kraft",
+      "netzbereich": "salzburg",
+      "netzebene": 4,
+      "messart": "leistungsgemessen",
+      "leistungspreis_ct_kw": 4560.0,
+      "leistungspreis_zeitraum": "jahr",
+      "arbeitspreis_ct_kwh": 0.99,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 3 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.159
+    },
+    {
+      "id": "steiermark-ne4-leistungsgemessen-2026-in_kraft",
+      "netzbereich": "steiermark",
+      "netzebene": 4,
+      "messart": "leistungsgemessen",
+      "leistungspreis_ct_kw": 4260.0,
+      "leistungspreis_zeitraum": "jahr",
+      "arbeitspreis_ct_kwh": 1.19,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 3 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.116
+    },
+    {
+      "id": "tirol-ne4-leistungsgemessen-2026-in_kraft",
+      "netzbereich": "tirol",
+      "netzebene": 4,
+      "messart": "leistungsgemessen",
+      "leistungspreis_ct_kw": 6036.0,
+      "leistungspreis_zeitraum": "jahr",
+      "arbeitspreis_ct_kwh": 1.07,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 3 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.14
+    },
+    {
+      "id": "innsbruck-ne4-leistungsgemessen-2026-in_kraft",
+      "netzbereich": "innsbruck",
+      "netzebene": 4,
+      "messart": "leistungsgemessen",
+      "leistungspreis_ct_kw": 4332.0,
+      "leistungspreis_zeitraum": "jahr",
+      "arbeitspreis_ct_kwh": 1.58,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 3 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.07
+    },
+    {
+      "id": "vorarlberg-ne4-leistungsgemessen-2026-in_kraft",
+      "netzbereich": "vorarlberg",
+      "netzebene": 4,
+      "messart": "leistungsgemessen",
+      "leistungspreis_ct_kw": 2580.0,
+      "leistungspreis_zeitraum": "jahr",
+      "arbeitspreis_ct_kwh": 0.89,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 3 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.085
+    },
+    {
+      "id": "wien-ne4-leistungsgemessen-2026-in_kraft",
+      "netzbereich": "wien",
+      "netzebene": 4,
+      "messart": "leistungsgemessen",
+      "leistungspreis_ct_kw": 4332.0,
+      "leistungspreis_zeitraum": "jahr",
+      "arbeitspreis_ct_kwh": 0.72,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 3 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.143
+    },
+    {
+      "id": "burgenland-ne5-leistungsgemessen-2026-in_kraft",
+      "netzbereich": "burgenland",
+      "netzebene": 5,
+      "messart": "leistungsgemessen",
+      "leistungspreis_ct_kw": 10056.0,
+      "leistungspreis_zeitraum": "jahr",
+      "arbeitspreis_ct_kwh": 2.98,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 4 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.0
+    },
+    {
+      "id": "burgenland-ne5-unterbrechbar-2026-in_kraft",
+      "netzbereich": "burgenland",
+      "netzebene": 5,
+      "messart": "unterbrechbar",
+      "arbeitspreis_ct_kwh": 2.98,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 4 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.0
+    },
+    {
+      "id": "kaernten-ne5-leistungsgemessen-2026-in_kraft",
+      "netzbereich": "kaernten",
+      "netzebene": 5,
+      "messart": "leistungsgemessen",
+      "leistungspreis_ct_kw": 7512.0,
+      "leistungspreis_zeitraum": "jahr",
+      "arbeitspreis_ct_kwh": 2.1,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 4 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.166
+    },
+    {
+      "id": "klagenfurt-ne5-leistungsgemessen-2026-in_kraft",
+      "netzbereich": "klagenfurt",
+      "netzebene": 5,
+      "messart": "leistungsgemessen",
+      "leistungspreis_ct_kw": 7836.0,
+      "leistungspreis_zeitraum": "jahr",
+      "arbeitspreis_ct_kwh": 1.98,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 4 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.284
+    },
+    {
+      "id": "klagenfurt-ne5-unterbrechbar-2026-in_kraft",
+      "netzbereich": "klagenfurt",
+      "netzebene": 5,
+      "messart": "unterbrechbar",
+      "arbeitspreis_ct_kwh": 1.98,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 4 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.284
+    },
+    {
+      "id": "niederoesterreich-ne5-leistungsgemessen-2026-in_kraft",
+      "netzbereich": "niederoesterreich",
+      "netzebene": 5,
+      "messart": "leistungsgemessen",
+      "leistungspreis_ct_kw": 7248.0,
+      "leistungspreis_zeitraum": "jahr",
+      "arbeitspreis_ct_kwh": 1.5,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 4 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.206
+    },
+    {
+      "id": "niederoesterreich-ne5-unterbrechbar-2026-in_kraft",
+      "netzbereich": "niederoesterreich",
+      "netzebene": 5,
+      "messart": "unterbrechbar",
+      "arbeitspreis_ct_kwh": 1.5,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 4 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.206
+    },
+    {
+      "id": "oberoesterreich-ne5-leistungsgemessen-2026-in_kraft",
+      "netzbereich": "oberoesterreich",
+      "netzebene": 5,
+      "messart": "leistungsgemessen",
+      "leistungspreis_ct_kw": 5772.0,
+      "leistungspreis_zeitraum": "jahr",
+      "arbeitspreis_ct_kwh": 1.29,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 4 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.197
+    },
+    {
+      "id": "linz-ne5-leistungsgemessen-2026-in_kraft",
+      "netzbereich": "linz",
+      "netzebene": 5,
+      "messart": "leistungsgemessen",
+      "leistungspreis_ct_kw": 6024.0,
+      "leistungspreis_zeitraum": "jahr",
+      "arbeitspreis_ct_kwh": 1.45,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 4 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.126
+    },
+    {
+      "id": "salzburg-ne5-leistungsgemessen-2026-in_kraft",
+      "netzbereich": "salzburg",
+      "netzebene": 5,
+      "messart": "leistungsgemessen",
+      "leistungspreis_ct_kw": 6420.0,
+      "leistungspreis_zeitraum": "jahr",
+      "arbeitspreis_ct_kwh": 1.68,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 4 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.198
+    },
+    {
+      "id": "steiermark-ne5-leistungsgemessen-2026-in_kraft",
+      "netzbereich": "steiermark",
+      "netzebene": 5,
+      "messart": "leistungsgemessen",
+      "leistungspreis_ct_kw": 5844.0,
+      "leistungspreis_zeitraum": "jahr",
+      "arbeitspreis_ct_kwh": 1.89,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 4 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.118
+    },
+    {
+      "id": "graz-ne5-leistungsgemessen-2026-in_kraft",
+      "netzbereich": "graz",
+      "netzebene": 5,
+      "messart": "leistungsgemessen",
+      "leistungspreis_ct_kw": 3996.0,
+      "leistungspreis_zeitraum": "jahr",
+      "arbeitspreis_ct_kwh": 1.31,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 4 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.226
+    },
+    {
+      "id": "tirol-ne5-leistungsgemessen-2026-in_kraft",
+      "netzbereich": "tirol",
+      "netzebene": 5,
+      "messart": "leistungsgemessen",
+      "leistungspreis_ct_kw": 6648.0,
+      "leistungspreis_zeitraum": "jahr",
+      "arbeitspreis_ct_kwh": 1.73,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 4 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.159
+    },
+    {
+      "id": "innsbruck-ne5-leistungsgemessen-2026-in_kraft",
+      "netzbereich": "innsbruck",
+      "netzebene": 5,
+      "messart": "leistungsgemessen",
+      "leistungspreis_ct_kw": 4344.0,
+      "leistungspreis_zeitraum": "jahr",
+      "arbeitspreis_ct_kwh": 2.29,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 4 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.112
+    },
+    {
+      "id": "vorarlberg-ne5-leistungsgemessen-2026-in_kraft",
+      "netzbereich": "vorarlberg",
+      "netzebene": 5,
+      "messart": "leistungsgemessen",
+      "leistungspreis_ct_kw": 3732.0,
+      "leistungspreis_zeitraum": "jahr",
+      "arbeitspreis_ct_kwh": 1.54,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 4 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.137
+    },
+    {
+      "id": "wien-ne5-leistungsgemessen-2026-in_kraft",
+      "netzbereich": "wien",
+      "netzebene": 5,
+      "messart": "leistungsgemessen",
+      "leistungspreis_ct_kw": 5532.0,
+      "leistungspreis_zeitraum": "jahr",
+      "arbeitspreis_ct_kwh": 1.31,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 4 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.175
+    },
+    {
+      "id": "kleinwalsertal-ne5-leistungsgemessen-2026-in_kraft",
+      "netzbereich": "kleinwalsertal",
+      "netzebene": 5,
+      "messart": "leistungsgemessen",
+      "leistungspreis_ct_kw": 8676.0,
+      "leistungspreis_zeitraum": "jahr",
+      "arbeitspreis_ct_kwh": 9.33,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 4 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.15
+    },
+    {
+      "id": "burgenland-ne6-leistungsgemessen-2026-in_kraft",
+      "netzbereich": "burgenland",
+      "netzebene": 6,
+      "messart": "leistungsgemessen",
+      "leistungspreis_ct_kw": 8796.0,
+      "leistungspreis_zeitraum": "jahr",
+      "arbeitspreis_ct_kwh": 3.79,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 5 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.0
+    },
+    {
+      "id": "burgenland-ne6-unterbrechbar-2026-in_kraft",
+      "netzbereich": "burgenland",
+      "netzebene": 6,
+      "messart": "unterbrechbar",
+      "arbeitspreis_ct_kwh": 3.79,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 5 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.0
+    },
+    {
+      "id": "kaernten-ne6-leistungsgemessen-2026-in_kraft",
+      "netzbereich": "kaernten",
+      "netzebene": 6,
+      "messart": "leistungsgemessen",
+      "leistungspreis_ct_kw": 7548.0,
+      "leistungspreis_zeitraum": "jahr",
+      "arbeitspreis_ct_kwh": 2.33,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 5 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.307
+    },
+    {
+      "id": "klagenfurt-ne6-leistungsgemessen-2026-in_kraft",
+      "netzbereich": "klagenfurt",
+      "netzebene": 6,
+      "messart": "leistungsgemessen",
+      "leistungspreis_ct_kw": 8460.0,
+      "leistungspreis_zeitraum": "jahr",
+      "arbeitspreis_ct_kwh": 3.14,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 5 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.444
+    },
+    {
+      "id": "klagenfurt-ne6-unterbrechbar-2026-in_kraft",
+      "netzbereich": "klagenfurt",
+      "netzebene": 6,
+      "messart": "unterbrechbar",
+      "arbeitspreis_ct_kwh": 3.14,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 5 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.444
+    },
+    {
+      "id": "niederoesterreich-ne6-leistungsgemessen-2026-in_kraft",
+      "netzbereich": "niederoesterreich",
+      "netzebene": 6,
+      "messart": "leistungsgemessen",
+      "leistungspreis_ct_kw": 7428.0,
+      "leistungspreis_zeitraum": "jahr",
+      "arbeitspreis_ct_kwh": 2.56,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 5 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.349
+    },
+    {
+      "id": "niederoesterreich-ne6-unterbrechbar-2026-in_kraft",
+      "netzbereich": "niederoesterreich",
+      "netzebene": 6,
+      "messart": "unterbrechbar",
+      "arbeitspreis_ct_kwh": 2.56,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 5 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.349
+    },
+    {
+      "id": "oberoesterreich-ne6-leistungsgemessen-2026-in_kraft",
+      "netzbereich": "oberoesterreich",
+      "netzebene": 6,
+      "messart": "leistungsgemessen",
+      "leistungspreis_ct_kw": 6588.0,
+      "leistungspreis_zeitraum": "jahr",
+      "arbeitspreis_ct_kwh": 2.37,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 5 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.454
+    },
+    {
+      "id": "linz-ne6-leistungsgemessen-2026-in_kraft",
+      "netzbereich": "linz",
+      "netzebene": 6,
+      "messart": "leistungsgemessen",
+      "leistungspreis_ct_kw": 6396.0,
+      "leistungspreis_zeitraum": "jahr",
+      "arbeitspreis_ct_kwh": 2.74,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 5 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.324
+    },
+    {
+      "id": "salzburg-ne6-leistungsgemessen-2026-in_kraft",
+      "netzbereich": "salzburg",
+      "netzebene": 6,
+      "messart": "leistungsgemessen",
+      "leistungspreis_ct_kw": 6660.0,
+      "leistungspreis_zeitraum": "jahr",
+      "arbeitspreis_ct_kwh": 2.86,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 5 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.344
+    },
+    {
+      "id": "steiermark-ne6-leistungsgemessen-2026-in_kraft",
+      "netzbereich": "steiermark",
+      "netzebene": 6,
+      "messart": "leistungsgemessen",
+      "leistungspreis_ct_kw": 6456.0,
+      "leistungspreis_zeitraum": "jahr",
+      "arbeitspreis_ct_kwh": 2.77,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 5 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.197
+    },
+    {
+      "id": "steiermark-ne6-unterbrechbar-2026-in_kraft",
+      "netzbereich": "steiermark",
+      "netzebene": 6,
+      "messart": "unterbrechbar",
+      "arbeitspreis_ct_kwh": 2.77,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 5 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.197
+    },
+    {
+      "id": "graz-ne6-leistungsgemessen-2026-in_kraft",
+      "netzbereich": "graz",
+      "netzebene": 6,
+      "messart": "leistungsgemessen",
+      "leistungspreis_ct_kw": 3864.0,
+      "leistungspreis_zeitraum": "jahr",
+      "arbeitspreis_ct_kwh": 1.9,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 5 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.31
+    },
+    {
+      "id": "tirol-ne6-leistungsgemessen-2026-in_kraft",
+      "netzbereich": "tirol",
+      "netzebene": 6,
+      "messart": "leistungsgemessen",
+      "leistungspreis_ct_kw": 7212.0,
+      "leistungspreis_zeitraum": "jahr",
+      "arbeitspreis_ct_kwh": 2.95,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 5 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.292
+    },
+    {
+      "id": "innsbruck-ne6-leistungsgemessen-2026-in_kraft",
+      "netzbereich": "innsbruck",
+      "netzebene": 6,
+      "messart": "leistungsgemessen",
+      "leistungspreis_ct_kw": 5424.0,
+      "leistungspreis_zeitraum": "jahr",
+      "arbeitspreis_ct_kwh": 2.9,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 5 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.218
+    },
+    {
+      "id": "vorarlberg-ne6-leistungsgemessen-2026-in_kraft",
+      "netzbereich": "vorarlberg",
+      "netzebene": 6,
+      "messart": "leistungsgemessen",
+      "leistungspreis_ct_kw": 5844.0,
+      "leistungspreis_zeitraum": "jahr",
+      "arbeitspreis_ct_kwh": 2.42,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 5 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.222
+    },
+    {
+      "id": "wien-ne6-leistungsgemessen-2026-in_kraft",
+      "netzbereich": "wien",
+      "netzebene": 6,
+      "messart": "leistungsgemessen",
+      "leistungspreis_ct_kw": 5952.0,
+      "leistungspreis_zeitraum": "jahr",
+      "arbeitspreis_ct_kwh": 1.93,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 5 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.307
+    },
+    {
+      "id": "kleinwalsertal-ne6-leistungsgemessen-2026-in_kraft",
+      "netzbereich": "kleinwalsertal",
+      "netzebene": 6,
+      "messart": "leistungsgemessen",
+      "leistungspreis_ct_kw": 15372.0,
+      "leistungspreis_zeitraum": "jahr",
+      "arbeitspreis_ct_kwh": 9.61,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 5 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.296
+    },
+    {
+      "id": "kleinwalsertal-ne6-unterbrechbar-2026-in_kraft",
+      "netzbereich": "kleinwalsertal",
+      "netzebene": 6,
+      "messart": "unterbrechbar",
+      "arbeitspreis_ct_kwh": 7.86,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 5 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.296
+    },
+    {
+      "id": "burgenland-ne7-leistungsgemessen-2026-in_kraft",
+      "netzbereich": "burgenland",
+      "netzebene": 7,
+      "messart": "leistungsgemessen",
+      "leistungspreis_ct_kw": 7656.0,
+      "leistungspreis_zeitraum": "jahr",
+      "arbeitspreis_ct_kwh": 5.83,
+      "arbeitspreis_snap_winap_ct_kwh": 4.66,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.0
+    },
+    {
+      "id": "burgenland-ne7-nicht_leistungsgemessen-2026-in_kraft",
+      "netzbereich": "burgenland",
+      "netzebene": 7,
+      "messart": "nicht_leistungsgemessen",
+      "pauschale_eur_jahr": 54.0,
+      "arbeitspreis_ct_kwh": 8.46,
+      "arbeitspreis_snap_winap_ct_kwh": 6.77,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.0
+    },
+    {
+      "id": "burgenland-ne7-unterbrechbar-2026-in_kraft",
+      "netzbereich": "burgenland",
+      "netzebene": 7,
+      "messart": "unterbrechbar",
+      "arbeitspreis_ct_kwh": 5.3,
+      "arbeitspreis_snap_winap_ct_kwh": 4.24,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.0
+    },
+    {
+      "id": "kaernten-ne7-leistungsgemessen-2026-in_kraft",
+      "netzbereich": "kaernten",
+      "netzebene": 7,
+      "messart": "leistungsgemessen",
+      "leistungspreis_ct_kw": 11232.0,
+      "leistungspreis_zeitraum": "jahr",
+      "arbeitspreis_ct_kwh": 5.47,
+      "arbeitspreis_snap_winap_ct_kwh": 4.38,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.368
+    },
+    {
+      "id": "kaernten-ne7-nicht_leistungsgemessen-2026-in_kraft",
+      "netzbereich": "kaernten",
+      "netzebene": 7,
+      "messart": "nicht_leistungsgemessen",
+      "pauschale_eur_jahr": 54.0,
+      "arbeitspreis_ct_kwh": 9.67,
+      "arbeitspreis_snap_winap_ct_kwh": 7.74,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.368
+    },
+    {
+      "id": "kaernten-ne7-unterbrechbar-2026-in_kraft",
+      "netzbereich": "kaernten",
+      "netzebene": 7,
+      "messart": "unterbrechbar",
+      "arbeitspreis_ct_kwh": 5.47,
+      "arbeitspreis_snap_winap_ct_kwh": 4.38,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.368
+    },
+    {
+      "id": "klagenfurt-ne7-leistungsgemessen-2026-in_kraft",
+      "netzbereich": "klagenfurt",
+      "netzebene": 7,
+      "messart": "leistungsgemessen",
+      "leistungspreis_ct_kw": 9516.0,
+      "leistungspreis_zeitraum": "jahr",
+      "arbeitspreis_ct_kwh": 4.36,
+      "arbeitspreis_snap_winap_ct_kwh": 3.49,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.578
+    },
+    {
+      "id": "klagenfurt-ne7-nicht_leistungsgemessen-2026-in_kraft",
+      "netzbereich": "klagenfurt",
+      "netzebene": 7,
+      "messart": "nicht_leistungsgemessen",
+      "pauschale_eur_jahr": 54.0,
+      "arbeitspreis_ct_kwh": 6.9,
+      "arbeitspreis_snap_winap_ct_kwh": 5.52,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.578
+    },
+    {
+      "id": "klagenfurt-ne7-unterbrechbar-2026-in_kraft",
+      "netzbereich": "klagenfurt",
+      "netzebene": 7,
+      "messart": "unterbrechbar",
+      "arbeitspreis_ct_kwh": 4.36,
+      "arbeitspreis_snap_winap_ct_kwh": 3.49,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.578
+    },
+    {
+      "id": "niederoesterreich-ne7-leistungsgemessen-2026-in_kraft",
+      "netzbereich": "niederoesterreich",
+      "netzebene": 7,
+      "messart": "leistungsgemessen",
+      "leistungspreis_ct_kw": 5604.0,
+      "leistungspreis_zeitraum": "jahr",
+      "arbeitspreis_ct_kwh": 6.65,
+      "arbeitspreis_snap_winap_ct_kwh": 5.32,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.384
+    },
+    {
+      "id": "niederoesterreich-ne7-nicht_leistungsgemessen-2026-in_kraft",
+      "netzbereich": "niederoesterreich",
+      "netzebene": 7,
+      "messart": "nicht_leistungsgemessen",
+      "pauschale_eur_jahr": 54.0,
+      "arbeitspreis_ct_kwh": 8.79,
+      "arbeitspreis_snap_winap_ct_kwh": 7.03,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.384
+    },
+    {
+      "id": "niederoesterreich-ne7-unterbrechbar-2026-in_kraft",
+      "netzbereich": "niederoesterreich",
+      "netzebene": 7,
+      "messart": "unterbrechbar",
+      "arbeitspreis_ct_kwh": 6.65,
+      "arbeitspreis_snap_winap_ct_kwh": 5.32,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.384
+    },
+    {
+      "id": "oberoesterreich-ne7-leistungsgemessen-2026-in_kraft",
+      "netzbereich": "oberoesterreich",
+      "netzebene": 7,
+      "messart": "leistungsgemessen",
+      "leistungspreis_ct_kw": 5256.0,
+      "leistungspreis_zeitraum": "jahr",
+      "arbeitspreis_ct_kwh": 4.68,
+      "arbeitspreis_snap_winap_ct_kwh": 3.74,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.528
+    },
+    {
+      "id": "oberoesterreich-ne7-nicht_leistungsgemessen-2026-in_kraft",
+      "netzbereich": "oberoesterreich",
+      "netzebene": 7,
+      "messart": "nicht_leistungsgemessen",
+      "pauschale_eur_jahr": 54.0,
+      "arbeitspreis_ct_kwh": 6.29,
+      "arbeitspreis_snap_winap_ct_kwh": 5.03,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.528
+    },
+    {
+      "id": "oberoesterreich-ne7-unterbrechbar-2026-in_kraft",
+      "netzbereich": "oberoesterreich",
+      "netzebene": 7,
+      "messart": "unterbrechbar",
+      "arbeitspreis_ct_kwh": 4.09,
+      "arbeitspreis_snap_winap_ct_kwh": 3.27,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.528
+    },
+    {
+      "id": "linz-ne7-leistungsgemessen-2026-in_kraft",
+      "netzbereich": "linz",
+      "netzebene": 7,
+      "messart": "leistungsgemessen",
+      "leistungspreis_ct_kw": 6504.0,
+      "leistungspreis_zeitraum": "jahr",
+      "arbeitspreis_ct_kwh": 3.26,
+      "arbeitspreis_snap_winap_ct_kwh": 2.61,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.487
+    },
+    {
+      "id": "linz-ne7-nicht_leistungsgemessen-2026-in_kraft",
+      "netzbereich": "linz",
+      "netzebene": 7,
+      "messart": "nicht_leistungsgemessen",
+      "pauschale_eur_jahr": 54.0,
+      "arbeitspreis_ct_kwh": 5.57,
+      "arbeitspreis_snap_winap_ct_kwh": 4.46,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.487
+    },
+    {
+      "id": "linz-ne7-unterbrechbar-2026-in_kraft",
+      "netzbereich": "linz",
+      "netzebene": 7,
+      "messart": "unterbrechbar",
+      "arbeitspreis_ct_kwh": 4.85,
+      "arbeitspreis_snap_winap_ct_kwh": 3.88,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.487
+    },
+    {
+      "id": "salzburg-ne7-leistungsgemessen-2026-in_kraft",
+      "netzbereich": "salzburg",
+      "netzebene": 7,
+      "messart": "leistungsgemessen",
+      "leistungspreis_ct_kw": 7164.0,
+      "leistungspreis_zeitraum": "jahr",
+      "arbeitspreis_ct_kwh": 3.91,
+      "arbeitspreis_snap_winap_ct_kwh": 3.13,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.357
+    },
+    {
+      "id": "salzburg-ne7-nicht_leistungsgemessen-2026-in_kraft",
+      "netzbereich": "salzburg",
+      "netzebene": 7,
+      "messart": "nicht_leistungsgemessen",
+      "pauschale_eur_jahr": 54.0,
+      "arbeitspreis_ct_kwh": 6.59,
+      "arbeitspreis_snap_winap_ct_kwh": 5.27,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.357
+    },
+    {
+      "id": "salzburg-ne7-unterbrechbar-2026-in_kraft",
+      "netzbereich": "salzburg",
+      "netzebene": 7,
+      "messart": "unterbrechbar",
+      "arbeitspreis_ct_kwh": 3.91,
+      "arbeitspreis_snap_winap_ct_kwh": 3.13,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.357
+    },
+    {
+      "id": "steiermark-ne7-leistungsgemessen-2026-in_kraft",
+      "netzbereich": "steiermark",
+      "netzebene": 7,
+      "messart": "leistungsgemessen",
+      "leistungspreis_ct_kw": 6876.0,
+      "leistungspreis_zeitraum": "jahr",
+      "arbeitspreis_ct_kwh": 6.78,
+      "arbeitspreis_snap_winap_ct_kwh": 5.42,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.336
+    },
+    {
+      "id": "steiermark-ne7-nicht_leistungsgemessen-2026-in_kraft",
+      "netzbereich": "steiermark",
+      "netzebene": 7,
+      "messart": "nicht_leistungsgemessen",
+      "pauschale_eur_jahr": 54.0,
+      "arbeitspreis_ct_kwh": 8.82,
+      "arbeitspreis_snap_winap_ct_kwh": 7.06,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.336
+    },
+    {
+      "id": "steiermark-ne7-unterbrechbar-2026-in_kraft",
+      "netzbereich": "steiermark",
+      "netzebene": 7,
+      "messart": "unterbrechbar",
+      "arbeitspreis_ct_kwh": 5.6,
+      "arbeitspreis_snap_winap_ct_kwh": 4.48,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.336
+    },
+    {
+      "id": "steiermark-ne7-nicht_leistungsgemessen-doppeltarif-2026-in_kraft",
+      "netzbereich": "steiermark",
+      "netzebene": 7,
+      "messart": "nicht_leistungsgemessen",
+      "variante": "doppeltarif",
+      "pauschale_eur_jahr": 54.0,
+      "arbeitspreis_ct_kwh": 9.25,
+      "anmerkung": "Doppeltarif: Arbeitspreis Tag 9.25 ct/kWh (hier eingetragen), Nacht 8.30 ct/kWh. Aufgehoben ab 01.04.2026 (BGBl. II Nr. 305/2025, Z 14).",
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": "2026-03-31",
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.336
+    },
+    {
+      "id": "graz-ne7-leistungsgemessen-2026-in_kraft",
+      "netzbereich": "graz",
+      "netzebene": 7,
+      "messart": "leistungsgemessen",
+      "leistungspreis_ct_kw": 4692.0,
+      "leistungspreis_zeitraum": "jahr",
+      "arbeitspreis_ct_kwh": 4.23,
+      "arbeitspreis_snap_winap_ct_kwh": 3.38,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.658
+    },
+    {
+      "id": "graz-ne7-nicht_leistungsgemessen-2026-in_kraft",
+      "netzbereich": "graz",
+      "netzebene": 7,
+      "messart": "nicht_leistungsgemessen",
+      "pauschale_eur_jahr": 54.0,
+      "arbeitspreis_ct_kwh": 5.17,
+      "arbeitspreis_snap_winap_ct_kwh": 4.14,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.658
+    },
+    {
+      "id": "graz-ne7-unterbrechbar-2026-in_kraft",
+      "netzbereich": "graz",
+      "netzebene": 7,
+      "messart": "unterbrechbar",
+      "arbeitspreis_ct_kwh": 3.16,
+      "arbeitspreis_snap_winap_ct_kwh": 2.53,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.658
+    },
+    {
+      "id": "graz-ne7-nicht_leistungsgemessen-doppeltarif-2026-in_kraft",
+      "netzbereich": "graz",
+      "netzebene": 7,
+      "messart": "nicht_leistungsgemessen",
+      "variante": "doppeltarif",
+      "pauschale_eur_jahr": 54.0,
+      "arbeitspreis_ct_kwh": 5.25,
+      "anmerkung": "Doppeltarif: Arbeitspreis Tag 5.25 ct/kWh (hier eingetragen), Nacht 4.85 ct/kWh. Aufgehoben ab 01.04.2026 (BGBl. II Nr. 305/2025, Z 14).",
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": "2026-03-31",
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.658
+    },
+    {
+      "id": "tirol-ne7-leistungsgemessen-2026-in_kraft",
+      "netzbereich": "tirol",
+      "netzebene": 7,
+      "messart": "leistungsgemessen",
+      "leistungspreis_ct_kw": 7092.0,
+      "leistungspreis_zeitraum": "jahr",
+      "arbeitspreis_ct_kwh": 3.66,
+      "arbeitspreis_snap_winap_ct_kwh": 2.93,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.293
+    },
+    {
+      "id": "tirol-ne7-nicht_leistungsgemessen-2026-in_kraft",
+      "netzbereich": "tirol",
+      "netzebene": 7,
+      "messart": "nicht_leistungsgemessen",
+      "pauschale_eur_jahr": 54.0,
+      "arbeitspreis_ct_kwh": 6.81,
+      "arbeitspreis_snap_winap_ct_kwh": 5.45,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.293
+    },
+    {
+      "id": "tirol-ne7-unterbrechbar-2026-in_kraft",
+      "netzbereich": "tirol",
+      "netzebene": 7,
+      "messart": "unterbrechbar",
+      "arbeitspreis_ct_kwh": 5.5,
+      "arbeitspreis_snap_winap_ct_kwh": 4.4,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.293
+    },
+    {
+      "id": "tirol-ne7-nicht_leistungsgemessen-doppeltarif-2026-in_kraft",
+      "netzbereich": "tirol",
+      "netzebene": 7,
+      "messart": "nicht_leistungsgemessen",
+      "variante": "doppeltarif",
+      "pauschale_eur_jahr": 54.0,
+      "arbeitspreis_ct_kwh": 7.25,
+      "anmerkung": "Doppeltarif: Arbeitspreis Tag 7.25 ct/kWh (hier eingetragen), Nacht 6.26 ct/kWh. Aufgehoben ab 01.04.2026 (BGBl. II Nr. 305/2025, Z 14).",
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": "2026-03-31",
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.293
+    },
+    {
+      "id": "innsbruck-ne7-leistungsgemessen-2026-in_kraft",
+      "netzbereich": "innsbruck",
+      "netzebene": 7,
+      "messart": "leistungsgemessen",
+      "leistungspreis_ct_kw": 8412.0,
+      "leistungspreis_zeitraum": "jahr",
+      "arbeitspreis_ct_kwh": 5.72,
+      "arbeitspreis_snap_winap_ct_kwh": 4.58,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.453
+    },
+    {
+      "id": "innsbruck-ne7-nicht_leistungsgemessen-2026-in_kraft",
+      "netzbereich": "innsbruck",
+      "netzebene": 7,
+      "messart": "nicht_leistungsgemessen",
+      "pauschale_eur_jahr": 54.0,
+      "arbeitspreis_ct_kwh": 8.03,
+      "arbeitspreis_snap_winap_ct_kwh": 6.42,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.453
+    },
+    {
+      "id": "innsbruck-ne7-unterbrechbar-2026-in_kraft",
+      "netzbereich": "innsbruck",
+      "netzebene": 7,
+      "messart": "unterbrechbar",
+      "arbeitspreis_ct_kwh": 4.61,
+      "arbeitspreis_snap_winap_ct_kwh": 3.69,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.453
+    },
+    {
+      "id": "vorarlberg-ne7-leistungsgemessen-2026-in_kraft",
+      "netzbereich": "vorarlberg",
+      "netzebene": 7,
+      "messart": "leistungsgemessen",
+      "leistungspreis_ct_kw": 6384.0,
+      "leistungspreis_zeitraum": "jahr",
+      "arbeitspreis_ct_kwh": 2.84,
+      "arbeitspreis_snap_winap_ct_kwh": 2.27,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.393
+    },
+    {
+      "id": "vorarlberg-ne7-nicht_leistungsgemessen-2026-in_kraft",
+      "netzbereich": "vorarlberg",
+      "netzebene": 7,
+      "messart": "nicht_leistungsgemessen",
+      "pauschale_eur_jahr": 54.0,
+      "arbeitspreis_ct_kwh": 4.96,
+      "arbeitspreis_snap_winap_ct_kwh": 3.97,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.393
+    },
+    {
+      "id": "vorarlberg-ne7-unterbrechbar-2026-in_kraft",
+      "netzbereich": "vorarlberg",
+      "netzebene": 7,
+      "messart": "unterbrechbar",
+      "arbeitspreis_ct_kwh": 3.6,
+      "arbeitspreis_snap_winap_ct_kwh": 2.88,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.393
+    },
+    {
+      "id": "vorarlberg-ne7-nicht_leistungsgemessen-doppeltarif-2026-in_kraft",
+      "netzbereich": "vorarlberg",
+      "netzebene": 7,
+      "messart": "nicht_leistungsgemessen",
+      "variante": "doppeltarif",
+      "pauschale_eur_jahr": 54.0,
+      "arbeitspreis_ct_kwh": 5.2,
+      "anmerkung": "Doppeltarif: Arbeitspreis Tag 5.20 ct/kWh (hier eingetragen), Nacht 4.60 ct/kWh. Aufgehoben ab 01.04.2026 (BGBl. II Nr. 305/2025, Z 14).",
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": "2026-03-31",
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.393
+    },
+    {
+      "id": "wien-ne7-leistungsgemessen-2026-in_kraft",
+      "netzbereich": "wien",
+      "netzebene": 7,
+      "messart": "leistungsgemessen",
+      "leistungspreis_ct_kw": 8292.0,
+      "leistungspreis_zeitraum": "jahr",
+      "arbeitspreis_ct_kwh": 4.21,
+      "arbeitspreis_snap_winap_ct_kwh": 3.37,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.7
+    },
+    {
+      "id": "wien-ne7-nicht_leistungsgemessen-2026-in_kraft",
+      "netzbereich": "wien",
+      "netzebene": 7,
+      "messart": "nicht_leistungsgemessen",
+      "pauschale_eur_jahr": 54.0,
+      "arbeitspreis_ct_kwh": 6.98,
+      "arbeitspreis_snap_winap_ct_kwh": 5.58,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.7
+    },
+    {
+      "id": "wien-ne7-unterbrechbar-2026-in_kraft",
+      "netzbereich": "wien",
+      "netzebene": 7,
+      "messart": "unterbrechbar",
+      "arbeitspreis_ct_kwh": 4.21,
+      "arbeitspreis_snap_winap_ct_kwh": 3.37,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.7
+    },
+    {
+      "id": "kleinwalsertal-ne7-leistungsgemessen-2026-in_kraft",
+      "netzbereich": "kleinwalsertal",
+      "netzebene": 7,
+      "messart": "leistungsgemessen",
+      "leistungspreis_ct_kw": 18264.0,
+      "leistungspreis_zeitraum": "jahr",
+      "arbeitspreis_ct_kwh": 11.4,
+      "arbeitspreis_snap_winap_ct_kwh": 9.12,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.401
+    },
+    {
+      "id": "kleinwalsertal-ne7-nicht_leistungsgemessen-2026-in_kraft",
+      "netzbereich": "kleinwalsertal",
+      "netzebene": 7,
+      "messart": "nicht_leistungsgemessen",
+      "pauschale_eur_jahr": 54.0,
+      "arbeitspreis_ct_kwh": 17.73,
+      "arbeitspreis_snap_winap_ct_kwh": 14.18,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.401
+    },
+    {
+      "id": "kleinwalsertal-ne7-unterbrechbar-2026-in_kraft",
+      "netzbereich": "kleinwalsertal",
+      "netzebene": 7,
+      "messart": "unterbrechbar",
+      "arbeitspreis_ct_kwh": 8.7,
+      "arbeitspreis_snap_winap_ct_kwh": 6.96,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025",
+        "fundstelle": "§ 5 Abs. 1 Z 6 und § 6 lit. b (Netzverlust)",
+        "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40273638/NOR40273638.html",
+        "bgbl": "BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025"
+      },
+      "netzverlust_ct_kwh": 0.401
     }
   ]
 }
