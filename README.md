@@ -14,6 +14,7 @@ Veröffentlicht über GitHub Pages (feste Adressen, nur lesen, kein Schlüssel n
 | `v1/netzentgelte.json` | Netznutzungs-, Netzverlust- und Leistungsentgelte je Netzbereich und Netzebene |
 | `v1/eeg-reduktionen.json` | Abschläge auf das Netznutzungsentgelt für Energiegemeinschaften |
 | `v1/abgaben.json` | Elektrizitätsabgabe, Erneuerbaren-Förderbeitrag und -pauschale |
+| `v1/netzbetreiber.json` | Netzbetreiber-Nummer (Stellen 3–8 der Zählpunktnummer, z. B. `AT002000` = Netz Niederösterreich) → Netzbereich |
 
 Adresse: `https://jakobanger-gewozu.github.io/netzentgelte-at/v1/index.json`
 
@@ -28,6 +29,17 @@ Empfehlung für Programme: einmal täglich `index.json` holen, bei neuer `versio
 - **Leistungspreis**: `leistungspreis_ct_kw` mit `leistungspreis_zeitraum` – bis 2026 (SNE-V 2018) je kW und **Jahr**, ab 2027 (SNT-V 2027) je kW und **Monat**.
 - **Abgaben** (`abgaben.json`): `art`, `wert`, `einheit` (`ct_kwh`, `eur_kw_jahr`, `eur_zaehlpunkt_jahr`), optional `netzebene` (1 steht beim Förderbeitrag für Netzebene 1 und 2), `messart` und `variante` (Elektrizitätsabgabe 2026: `haushalt` 0,1 ct/kWh, `sonstige` 0,82 ct/kWh).
 - **Nur amtliche Werte.** Daten aus dem E-Control-Tarifkalkulator (Lieferantenpreise, berechnete Netzkosten) gehören **nicht** hierher – deren Weitergabe ist laut Nutzungsbedingungen nicht erlaubt.
+
+## Netzbetreiber und Netzbereich
+
+Die Netzentgelte gelten je **Netzbereich**, nicht je Netzbetreiber. Fast überall ist der Netzbereich das
+Bundesland; eigene Netzbereiche haben Linz (`AT003100`), Graz (`AT008100`), Klagenfurt (`AT007100`),
+Innsbruck (`AT005100`) und das Kleinwalsertal. Programme lesen die Netzbetreiber-Nummer aus der
+Zählpunktnummer (Stellen 3 bis 8) und finden über `netzbetreiber.json` den Netzbereich.
+
+`netzbetreiber.json` ist **nicht amtlich**, sondern aus öffentlichen Listen zusammengeführt (Quelle je
+Eintrag). `bestaetigt: true` heißt: in zwei Quellen gleich. Ist eine Nummer nicht enthalten, soll das
+Programm den Netzbereich einmal abfragen und sich merken.
 
 ## Wie neue Werte hineinkommen
 

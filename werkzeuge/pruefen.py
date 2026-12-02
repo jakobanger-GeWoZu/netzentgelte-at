@@ -8,6 +8,7 @@ Nur Standardbibliothek, damit es überall ohne Installation läuft.
 """
 import datetime as dt
 import json
+import re
 import subprocess
 import sys
 from pathlib import Path
@@ -167,10 +168,23 @@ def pruefe_abgaben(es):
                                                      e.get("variante", ""), e.get("status"))])
 
 
+def pruefe_netzbetreiber(es):
+    for e in es:
+        ort = f"netzbetreiber.json {e.get('id')}"
+        if not re.fullmatch(r"AT\d{6}", str(e.get("nummer", ""))) or e.get("id") != e.get("nummer"):
+            f(ort, "nummer muss AT + 6 Ziffern sein und gleich id")
+        if e.get("netzbereich") not in NETZBEREICHE:
+            f(ort, f"netzbereich unbekannt: {e.get('netzbereich')!r}")
+        if not e.get("name"):
+            f(ort, "name fehlt")
+        if not str((e.get("quelle") or {}).get("url", "")).startswith("https://"):
+            f(ort, "quelle.url muss mit https:// beginnen")
+
+
 def diff_markdown(basis):
     """Markdown-Tabelle der geänderten Einträge gegen eine Git-Referenz (für Mail und PR-Kommentar)."""
     zeilen = []
-    for name in ("netzentgelte.json", "eeg-reduktionen.json", "abgaben.json"):
+    for name in ("netzentgelte.json", "eeg-reduktionen.json", "abgaben.json", "netzbetreiber.json"):
         try:
             alt = json.loads(subprocess.run(["git", "show", f"{basis}:daten/v1/{name}"], cwd=WURZEL,
                                             capture_output=True, text=True, check=True).stdout)["eintraege"]
@@ -200,6 +214,7 @@ def main():
     pruefe_netzentgelte(lade("netzentgelte.json"))
     pruefe_reduktionen(lade("eeg-reduktionen.json"))
     pruefe_abgaben(lade("abgaben.json"))
+    pruefe_netzbetreiber(lade("netzbetreiber.json"))
     if "--diff" in sys.argv:
         print(diff_markdown(sys.argv[sys.argv.index("--diff") + 1]))
     if fehler:
