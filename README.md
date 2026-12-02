@@ -25,6 +25,8 @@ Empfehlung für Programme: einmal täglich `index.json` holen, bei neuer `versio
 - **Jeder Wert hat eine Quelle**: Bundesgesetzblatt-Nummer, Paragraf/Anlage, Link.
 - **`status`**: `in_kraft` (kundgemacht) oder `entwurf` (Begutachtungsentwurf, nur zur Vorschau). Programme sollen `entwurf` nur verwenden, wenn sie das ausdrücklich wollen.
 - **Einheiten** stehen im Feldnamen: `_ct_kwh` = Cent je kWh netto, `_eur_kw_jahr` = Euro je kW und Jahr netto, `_eur_jahr` = Euro je Jahr netto, `_pct` = Prozent.
+- **Leistungspreis**: `leistungspreis_ct_kw` mit `leistungspreis_zeitraum` – bis 2026 (SNE-V 2018) je kW und **Jahr**, ab 2027 (SNT-V 2027) je kW und **Monat**.
+- **Abgaben** (`abgaben.json`): `art`, `wert`, `einheit` (`ct_kwh`, `eur_kw_jahr`, `eur_zaehlpunkt_jahr`), optional `netzebene` (1 steht beim Förderbeitrag für Netzebene 1 und 2), `messart` und `variante` (Elektrizitätsabgabe 2026: `haushalt` 0,1 ct/kWh, `sonstige` 0,82 ct/kWh).
 - **Nur amtliche Werte.** Daten aus dem E-Control-Tarifkalkulator (Lieferantenpreise, berechnete Netzkosten) gehören **nicht** hierher – deren Weitergabe ist laut Nutzungsbedingungen nicht erlaubt.
 
 ## Wie neue Werte hineinkommen

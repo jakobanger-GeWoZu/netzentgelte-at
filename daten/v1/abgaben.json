@@ -1,5 +1,498 @@
 {
   "schema": "netzentgelte-at/abgaben/v1",
   "beschreibung": "Elektrizitätsabgabe, Erneuerbaren-Förderbeitrag und Erneuerbaren-Förderpauschale, netto ohne USt.",
-  "eintraege": []
+  "eintraege": [
+    {
+      "id": "foerderbeitrag-leistung-ne1-2026",
+      "art": "foerderbeitrag_leistung",
+      "wert": 1.07,
+      "einheit": "eur_kw_jahr",
+      "netzebene": 1,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": "2026-12-31",
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Erneuerbaren-Förderbeitragsverordnung 2026",
+        "url": "https://www.ris.bka.gv.at/eli/bgbl/II/2025/301",
+        "bgbl": "BGBl. II Nr. 301/2025",
+        "fundstelle": "§ 2 Abs. 1 Z 1"
+      },
+      "anmerkung": "Netzebenen 1 und 2"
+    },
+    {
+      "id": "foerderbeitrag-leistung-ne3-2026",
+      "art": "foerderbeitrag_leistung",
+      "wert": 3.87,
+      "einheit": "eur_kw_jahr",
+      "netzebene": 3,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": "2026-12-31",
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Erneuerbaren-Förderbeitragsverordnung 2026",
+        "url": "https://www.ris.bka.gv.at/eli/bgbl/II/2025/301",
+        "bgbl": "BGBl. II Nr. 301/2025",
+        "fundstelle": "§ 2 Abs. 1 Z 2"
+      }
+    },
+    {
+      "id": "foerderbeitrag-leistung-ne4-2026",
+      "art": "foerderbeitrag_leistung",
+      "wert": 5.564,
+      "einheit": "eur_kw_jahr",
+      "netzebene": 4,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": "2026-12-31",
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Erneuerbaren-Förderbeitragsverordnung 2026",
+        "url": "https://www.ris.bka.gv.at/eli/bgbl/II/2025/301",
+        "bgbl": "BGBl. II Nr. 301/2025",
+        "fundstelle": "§ 2 Abs. 1 Z 3"
+      }
+    },
+    {
+      "id": "foerderbeitrag-leistung-ne5-2026",
+      "art": "foerderbeitrag_leistung",
+      "wert": 4.918,
+      "einheit": "eur_kw_jahr",
+      "netzebene": 5,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": "2026-12-31",
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Erneuerbaren-Förderbeitragsverordnung 2026",
+        "url": "https://www.ris.bka.gv.at/eli/bgbl/II/2025/301",
+        "bgbl": "BGBl. II Nr. 301/2025",
+        "fundstelle": "§ 2 Abs. 1 Z 4"
+      }
+    },
+    {
+      "id": "foerderbeitrag-leistung-ne6-2026",
+      "art": "foerderbeitrag_leistung",
+      "wert": 5.252,
+      "einheit": "eur_kw_jahr",
+      "netzebene": 6,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": "2026-12-31",
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Erneuerbaren-Förderbeitragsverordnung 2026",
+        "url": "https://www.ris.bka.gv.at/eli/bgbl/II/2025/301",
+        "bgbl": "BGBl. II Nr. 301/2025",
+        "fundstelle": "§ 2 Abs. 1 Z 5"
+      }
+    },
+    {
+      "id": "foerderbeitrag-leistung-ne7-leistungsgemessen-2026",
+      "art": "foerderbeitrag_leistung",
+      "wert": 5.619,
+      "einheit": "eur_kw_jahr",
+      "netzebene": 7,
+      "messart": "leistungsgemessen",
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": "2026-12-31",
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Erneuerbaren-Förderbeitragsverordnung 2026",
+        "url": "https://www.ris.bka.gv.at/eli/bgbl/II/2025/301",
+        "bgbl": "BGBl. II Nr. 301/2025",
+        "fundstelle": "§ 2 Abs. 1 Z 6"
+      }
+    },
+    {
+      "id": "foerderbeitrag-leistung-ne7-unterbrechbar-2026",
+      "art": "foerderbeitrag_leistung",
+      "wert": 0.0,
+      "einheit": "eur_kw_jahr",
+      "netzebene": 7,
+      "messart": "unterbrechbar",
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": "2026-12-31",
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Erneuerbaren-Förderbeitragsverordnung 2026",
+        "url": "https://www.ris.bka.gv.at/eli/bgbl/II/2025/301",
+        "bgbl": "BGBl. II Nr. 301/2025",
+        "fundstelle": "§ 2 Abs. 1 Z 8"
+      }
+    },
+    {
+      "id": "foerderbeitrag-leistung-ne7-nicht_leistungsgemessen-2026",
+      "art": "foerderbeitrag_leistung",
+      "wert": 3.796,
+      "einheit": "eur_zaehlpunkt_jahr",
+      "netzebene": 7,
+      "messart": "nicht_leistungsgemessen",
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": "2026-12-31",
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Erneuerbaren-Förderbeitragsverordnung 2026",
+        "url": "https://www.ris.bka.gv.at/eli/bgbl/II/2025/301",
+        "bgbl": "BGBl. II Nr. 301/2025",
+        "fundstelle": "§ 2 Abs. 1 Z 7"
+      }
+    },
+    {
+      "id": "foerderbeitrag-arbeit-ne1-2026",
+      "art": "foerderbeitrag_arbeit",
+      "wert": 0.035,
+      "einheit": "ct_kwh",
+      "netzebene": 1,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": "2026-12-31",
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Erneuerbaren-Förderbeitragsverordnung 2026",
+        "url": "https://www.ris.bka.gv.at/eli/bgbl/II/2025/301",
+        "bgbl": "BGBl. II Nr. 301/2025",
+        "fundstelle": "§ 2 Abs. 2 Z 1"
+      },
+      "anmerkung": "Netzebenen 1 und 2"
+    },
+    {
+      "id": "foerderbeitrag-arbeit-ne3-2026",
+      "art": "foerderbeitrag_arbeit",
+      "wert": 0.073,
+      "einheit": "ct_kwh",
+      "netzebene": 3,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": "2026-12-31",
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Erneuerbaren-Förderbeitragsverordnung 2026",
+        "url": "https://www.ris.bka.gv.at/eli/bgbl/II/2025/301",
+        "bgbl": "BGBl. II Nr. 301/2025",
+        "fundstelle": "§ 2 Abs. 2 Z 2"
+      }
+    },
+    {
+      "id": "foerderbeitrag-arbeit-ne4-2026",
+      "art": "foerderbeitrag_arbeit",
+      "wert": 0.108,
+      "einheit": "ct_kwh",
+      "netzebene": 4,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": "2026-12-31",
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Erneuerbaren-Förderbeitragsverordnung 2026",
+        "url": "https://www.ris.bka.gv.at/eli/bgbl/II/2025/301",
+        "bgbl": "BGBl. II Nr. 301/2025",
+        "fundstelle": "§ 2 Abs. 2 Z 3"
+      }
+    },
+    {
+      "id": "foerderbeitrag-arbeit-ne5-2026",
+      "art": "foerderbeitrag_arbeit",
+      "wert": 0.127,
+      "einheit": "ct_kwh",
+      "netzebene": 5,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": "2026-12-31",
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Erneuerbaren-Förderbeitragsverordnung 2026",
+        "url": "https://www.ris.bka.gv.at/eli/bgbl/II/2025/301",
+        "bgbl": "BGBl. II Nr. 301/2025",
+        "fundstelle": "§ 2 Abs. 2 Z 4"
+      }
+    },
+    {
+      "id": "foerderbeitrag-arbeit-ne6-2026",
+      "art": "foerderbeitrag_arbeit",
+      "wert": 0.198,
+      "einheit": "ct_kwh",
+      "netzebene": 6,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": "2026-12-31",
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Erneuerbaren-Förderbeitragsverordnung 2026",
+        "url": "https://www.ris.bka.gv.at/eli/bgbl/II/2025/301",
+        "bgbl": "BGBl. II Nr. 301/2025",
+        "fundstelle": "§ 2 Abs. 2 Z 5"
+      }
+    },
+    {
+      "id": "foerderbeitrag-arbeit-ne7-leistungsgemessen-2026",
+      "art": "foerderbeitrag_arbeit",
+      "wert": 0.364,
+      "einheit": "ct_kwh",
+      "netzebene": 7,
+      "messart": "leistungsgemessen",
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": "2026-12-31",
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Erneuerbaren-Förderbeitragsverordnung 2026",
+        "url": "https://www.ris.bka.gv.at/eli/bgbl/II/2025/301",
+        "bgbl": "BGBl. II Nr. 301/2025",
+        "fundstelle": "§ 2 Abs. 2 Z 6"
+      }
+    },
+    {
+      "id": "foerderbeitrag-arbeit-ne7-nicht_leistungsgemessen-2026",
+      "art": "foerderbeitrag_arbeit",
+      "wert": 0.583,
+      "einheit": "ct_kwh",
+      "netzebene": 7,
+      "messart": "nicht_leistungsgemessen",
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": "2026-12-31",
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Erneuerbaren-Förderbeitragsverordnung 2026",
+        "url": "https://www.ris.bka.gv.at/eli/bgbl/II/2025/301",
+        "bgbl": "BGBl. II Nr. 301/2025",
+        "fundstelle": "§ 2 Abs. 2 Z 7"
+      }
+    },
+    {
+      "id": "foerderbeitrag-arbeit-ne7-unterbrechbar-2026",
+      "art": "foerderbeitrag_arbeit",
+      "wert": 0.347,
+      "einheit": "ct_kwh",
+      "netzebene": 7,
+      "messart": "unterbrechbar",
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": "2026-12-31",
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Erneuerbaren-Förderbeitragsverordnung 2026",
+        "url": "https://www.ris.bka.gv.at/eli/bgbl/II/2025/301",
+        "bgbl": "BGBl. II Nr. 301/2025",
+        "fundstelle": "§ 2 Abs. 2 Z 8"
+      }
+    },
+    {
+      "id": "foerderbeitrag-netzverlust-ne1-2026",
+      "art": "foerderbeitrag_netzverlust",
+      "wert": 0.007,
+      "einheit": "ct_kwh",
+      "netzebene": 1,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": "2026-12-31",
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Erneuerbaren-Förderbeitragsverordnung 2026",
+        "url": "https://www.ris.bka.gv.at/eli/bgbl/II/2025/301",
+        "bgbl": "BGBl. II Nr. 301/2025",
+        "fundstelle": "§ 2 Abs. 3 Z 1"
+      },
+      "anmerkung": "Netzebenen 1 und 2"
+    },
+    {
+      "id": "foerderbeitrag-netzverlust-ne3-2026",
+      "art": "foerderbeitrag_netzverlust",
+      "wert": 0.01,
+      "einheit": "ct_kwh",
+      "netzebene": 3,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": "2026-12-31",
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Erneuerbaren-Förderbeitragsverordnung 2026",
+        "url": "https://www.ris.bka.gv.at/eli/bgbl/II/2025/301",
+        "bgbl": "BGBl. II Nr. 301/2025",
+        "fundstelle": "§ 2 Abs. 3 Z 2"
+      }
+    },
+    {
+      "id": "foerderbeitrag-netzverlust-ne4-2026",
+      "art": "foerderbeitrag_netzverlust",
+      "wert": 0.011,
+      "einheit": "ct_kwh",
+      "netzebene": 4,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": "2026-12-31",
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Erneuerbaren-Förderbeitragsverordnung 2026",
+        "url": "https://www.ris.bka.gv.at/eli/bgbl/II/2025/301",
+        "bgbl": "BGBl. II Nr. 301/2025",
+        "fundstelle": "§ 2 Abs. 3 Z 3"
+      }
+    },
+    {
+      "id": "foerderbeitrag-netzverlust-ne5-2026",
+      "art": "foerderbeitrag_netzverlust",
+      "wert": 0.013,
+      "einheit": "ct_kwh",
+      "netzebene": 5,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": "2026-12-31",
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Erneuerbaren-Förderbeitragsverordnung 2026",
+        "url": "https://www.ris.bka.gv.at/eli/bgbl/II/2025/301",
+        "bgbl": "BGBl. II Nr. 301/2025",
+        "fundstelle": "§ 2 Abs. 3 Z 4"
+      }
+    },
+    {
+      "id": "foerderbeitrag-netzverlust-ne6-2026",
+      "art": "foerderbeitrag_netzverlust",
+      "wert": 0.011,
+      "einheit": "ct_kwh",
+      "netzebene": 6,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": "2026-12-31",
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Erneuerbaren-Förderbeitragsverordnung 2026",
+        "url": "https://www.ris.bka.gv.at/eli/bgbl/II/2025/301",
+        "bgbl": "BGBl. II Nr. 301/2025",
+        "fundstelle": "§ 2 Abs. 3 Z 5"
+      }
+    },
+    {
+      "id": "foerderbeitrag-netzverlust-ne7-2026",
+      "art": "foerderbeitrag_netzverlust",
+      "wert": 0.037,
+      "einheit": "ct_kwh",
+      "netzebene": 7,
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": "2026-12-31",
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Erneuerbaren-Förderbeitragsverordnung 2026",
+        "url": "https://www.ris.bka.gv.at/eli/bgbl/II/2025/301",
+        "bgbl": "BGBl. II Nr. 301/2025",
+        "fundstelle": "§ 2 Abs. 3 Z 6"
+      }
+    },
+    {
+      "id": "foerderpauschale-ne3-2025",
+      "art": "foerderpauschale",
+      "wert": 60524.03,
+      "einheit": "eur_zaehlpunkt_jahr",
+      "netzebene": 3,
+      "gueltig_ab": "2025-01-01",
+      "gueltig_bis": "2027-12-31",
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Erneuerbaren-Förderpauschale-Verordnung 2025",
+        "url": "https://www.ris.bka.gv.at/eli/bgbl/II/2024/416/20241230",
+        "bgbl": "BGBl. II Nr. 416/2024",
+        "fundstelle": "§ 1 Z 1"
+      },
+      "anmerkung": "gilt für Netzebenen 1 bis 3"
+    },
+    {
+      "id": "foerderpauschale-ne4-2025",
+      "art": "foerderpauschale",
+      "wert": 60524.03,
+      "einheit": "eur_zaehlpunkt_jahr",
+      "netzebene": 4,
+      "gueltig_ab": "2025-01-01",
+      "gueltig_bis": "2027-12-31",
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Erneuerbaren-Förderpauschale-Verordnung 2025",
+        "url": "https://www.ris.bka.gv.at/eli/bgbl/II/2024/416/20241230",
+        "bgbl": "BGBl. II Nr. 416/2024",
+        "fundstelle": "§ 1 Z 2"
+      }
+    },
+    {
+      "id": "foerderpauschale-ne5-2025",
+      "art": "foerderpauschale",
+      "wert": 8992.14,
+      "einheit": "eur_zaehlpunkt_jahr",
+      "netzebene": 5,
+      "gueltig_ab": "2025-01-01",
+      "gueltig_bis": "2027-12-31",
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Erneuerbaren-Förderpauschale-Verordnung 2025",
+        "url": "https://www.ris.bka.gv.at/eli/bgbl/II/2024/416/20241230",
+        "bgbl": "BGBl. II Nr. 416/2024",
+        "fundstelle": "§ 1 Z 3"
+      }
+    },
+    {
+      "id": "foerderpauschale-ne6-2025",
+      "art": "foerderpauschale",
+      "wert": 553.36,
+      "einheit": "eur_zaehlpunkt_jahr",
+      "netzebene": 6,
+      "gueltig_ab": "2025-01-01",
+      "gueltig_bis": "2027-12-31",
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Erneuerbaren-Förderpauschale-Verordnung 2025",
+        "url": "https://www.ris.bka.gv.at/eli/bgbl/II/2024/416/20241230",
+        "bgbl": "BGBl. II Nr. 416/2024",
+        "fundstelle": "§ 1 Z 4"
+      }
+    },
+    {
+      "id": "foerderpauschale-ne7-2025",
+      "art": "foerderpauschale",
+      "wert": 19.02,
+      "einheit": "eur_zaehlpunkt_jahr",
+      "netzebene": 7,
+      "gueltig_ab": "2025-01-01",
+      "gueltig_bis": "2027-12-31",
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Erneuerbaren-Förderpauschale-Verordnung 2025",
+        "url": "https://www.ris.bka.gv.at/eli/bgbl/II/2024/416/20241230",
+        "bgbl": "BGBl. II Nr. 416/2024",
+        "fundstelle": "§ 1 Z 5"
+      }
+    },
+    {
+      "id": "elektrizitaetsabgabe-haushalt-2026",
+      "art": "elektrizitaetsabgabe",
+      "wert": 0.1,
+      "einheit": "ct_kwh",
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": "2026-12-31",
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Elektrizitätsabgabegesetz",
+        "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005027",
+        "bgbl": "BGBl. Nr. 201/1996 idgF",
+        "fundstelle": "§ 7 Abs. 16 Z 1"
+      },
+      "anmerkung": "Lieferung an natürliche Personen, die die Voraussetzungen nach § 4 Abs. 1 Stromkostenzuschussgesetz erfüllen (Haushalte).",
+      "variante": "haushalt"
+    },
+    {
+      "id": "elektrizitaetsabgabe-sonstige-2026",
+      "art": "elektrizitaetsabgabe",
+      "wert": 0.82,
+      "einheit": "ct_kwh",
+      "gueltig_ab": "2026-01-01",
+      "gueltig_bis": "2026-12-31",
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Elektrizitätsabgabegesetz",
+        "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005027",
+        "bgbl": "BGBl. Nr. 201/1996 idgF",
+        "fundstelle": "§ 7 Abs. 16 Z 2"
+      },
+      "anmerkung": "Sonstige Lieferungen und Eigenverbrauch.",
+      "variante": "sonstige"
+    },
+    {
+      "id": "elektrizitaetsabgabe-regel",
+      "art": "elektrizitaetsabgabe",
+      "wert": 1.5,
+      "einheit": "ct_kwh",
+      "gueltig_ab": "2027-01-01",
+      "gueltig_bis": null,
+      "status": "in_kraft",
+      "quelle": {
+        "titel": "Elektrizitätsabgabegesetz",
+        "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005027",
+        "bgbl": "BGBl. Nr. 201/1996 idgF",
+        "fundstelle": "§ 4 Abs. 2"
+      },
+      "anmerkung": "Regelsatz 0,015 Euro je kWh; gilt nach Ablauf der befristeten Senkung (§ 7 Abs. 16), sofern nicht erneut geändert."
+    }
+  ]
 }
