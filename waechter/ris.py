@@ -48,8 +48,52 @@ def text(v):
     return str(v or "")
 
 
+def geltende_fassungen(eintrag, bekannt):
+    """Neue Fassungen einzelner Paragrafen eines Gesetzes bzw. einer Verordnung (RIS, Bundesrecht konsolidiert).
+    Findet auch Änderungen, die in Sammelgesetzen mit ganz anderem Titel kundgemacht wurden."""
+    seite, gefunden = 1, {}
+    while True:
+        q = {"Applikation": "BrKons", "Gesetzesnummer": eintrag["gesetzesnummer"],
+             "DokumenteProSeite": "OneHundred", "Seitennummer": seite}
+        req = urllib.request.Request(API + "?" + urllib.parse.urlencode(q),
+                                     headers={"Accept": "application/json", "User-Agent": "netzentgelte-at-waechter"})
+        with urllib.request.urlopen(req, timeout=60) as r:
+            erg = json.load(r)
+        for d in dokumente(erg):
+            m = d["Metadaten"]
+            br = m.get("Bundesrecht", {})
+            ko = br.get("BrKons", {}) if isinstance(br, dict) else {}
+            doc_id = text(m.get("Technisch", {}).get("ID"))
+            para = text(ko.get("ArtikelParagraphAnlage"))
+            ab = text(ko.get("Inkrafttretensdatum"))
+            if not doc_id or doc_id in bekannt or ab < CFG.get("ab_datum", "2025-01-01"):
+                continue
+            if eintrag.get("paragrafen") and para not in eintrag["paragrafen"]:
+                continue
+            gefunden[doc_id] = {
+                "id": doc_id,
+                "bgbl": text(ko.get("Kundmachungsorgan")),
+                "titel": f"{text(br.get('Kurztitel')) or eintrag['name']} {para}, Fassung ab {ab}",
+                "datum": ab,
+                "url": f"https://www.ris.bka.gv.at/Dokumente/Bundesnormen/{doc_id}/{doc_id}.html",
+                "suchbegriff": f"geltende Fassung {eintrag['name']}",
+            }
+        treffer_gesamt = int(text(erg["OgdSearchResult"]["OgdDocumentResults"]["Hits"]) or 0)
+        if seite * 100 >= treffer_gesamt:
+            return gefunden
+        seite += 1
+
+
 def main():
     treffer = {}
+    bekannt_datei = Path(__file__).parent / "bekannt.json"
+    bekannt = set(json.loads(bekannt_datei.read_text(encoding="utf-8"))["ids"]) if bekannt_datei.exists() else set()
+    for eintrag in CFG.get("geltende_fassungen", []):
+        try:
+            treffer.update(geltende_fassungen(eintrag, bekannt))
+        except Exception as ex:  # noqa: BLE001
+            print(f"RIS-Abfrage „{eintrag['name']}“ fehlgeschlagen: {ex}", file=sys.stderr)
+            sys.exit(2)
     for titel in CFG["titel"]:
         try:
             erg = abfrage(titel)
